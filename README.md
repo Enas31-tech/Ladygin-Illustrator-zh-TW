@@ -1,12 +1,26 @@
+<div align="center">
+
 # Illustrator 中文工具箱
 
-**v3.0.0-beta.1 · 首次公開測試版 · Windows 11 / Illustrator 2026 / CEP 12**
+### 讓設計更專注，讓操作更簡單。
+
+**32 個工具 · 5 大分類 · 免費開源 · 繁體中文**
+
+Windows 11 / Illustrator 2026 / CEP 12 · v3.0.0-beta.1 公開測試版
+
+[**↓ 下載 Windows 安裝包**](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip)　｜　[**專案網站**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/)　｜　[**♡ 打賞支持**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/)
+
+[所有發布版本](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases) · [SHA256 校驗檔](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/SHA256SUMS.txt) · [中文操作手冊](TOOL-GUIDE.md)
+
+</div>
+
+---
 
 以 Alexander Ladygin 的 [Illustrator Scripts](https://github.com/alexander-ladygin/illustrator-scripts) 為基礎的非官方繁體中文工具集。32 個實用工具、可停駐面板、五大分類、中英文搜尋、收藏、最近使用與雙擊執行。免費開源；原始授權及第三方聲明見下方。
 
 ## 下載與安裝
 
-從本 Repository 的 Releases 下載 `Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip`。原始碼 ZIP 主要供開發與維護。下載後可依 `SHA256SUMS.txt` 核對檔案，雜湊不等於數位簽章。
+**[直接下載 Windows 安裝包](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip)** 或前往 [版本發布頁](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/tag/v3.0.0-beta.1)。原始碼 ZIP 主要供開發與維護。下載後可依 `SHA256SUMS.txt` 核對檔案，雜湊不等於數位簽章。
 
 1. 完整解壓 ZIP，儲存文件並關閉 Illustrator。
 2. 雙擊 `Install.cmd`，以目前 Windows 帳號接受 UAC；閱讀未簽章警告後輸入 Y。
@@ -35,7 +49,7 @@
 
 ## 支持持續維護
 
-[打賞頁與設定說明](support/README.md) · 打賞完全自願，不影響免費使用。本次保留臺灣 Pay（臺灣銀行／中華郵政）、街口支付的配置位置，尚未提供實際收款 QR，所有方式均停用。啟用 GitHub Pages 後，Repository 首頁的 Website 欄位可連至打賞頁。
+[**♡ 前往打賞支持頁**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/) · [打賞頁設定說明](support/README.md) · 打賞完全自願，不影響免費使用。本次保留臺灣 Pay（臺灣銀行／中華郵政）、街口支付的配置位置，尚未提供實際收款 QR，所有方式均停用。專案網站及打賞頁已部署至 GitHub Pages。
 
 ## 問題回報、授權及致謝
 

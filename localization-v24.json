@@ -1,0 +1,495 @@
+{
+  "changes": [
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "old": "Right mouse click by button -> reverse \"依外部邊界對齊\"",
+      "new": "以滑鼠右鍵點擊按鈕，可反轉「依外部邊界對齊」設定",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "helpTip: 'Top Left'",
+      "new": "helpTip: '左上'",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "helpTip: 'Top Center'",
+      "new": "helpTip: '上方置中'",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "helpTip: 'Top Right'",
+      "new": "helpTip: '右上'",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "helpTip: 'Middle Left'",
+      "new": "helpTip: '左側置中'",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "helpTip: 'Center'",
+      "new": "helpTip: '置中'",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "helpTip: 'Middle Right'",
+      "new": "helpTip: '右側置中'",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "helpTip: 'Bottom Left'",
+      "new": "helpTip: '左下'",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "helpTip: 'Bottom Center'",
+      "new": "helpTip: '下方置中'",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "helpTip: 'Bottom Right'",
+      "new": "helpTip: '右下'",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "old": "'Error: '",
+      "new": "'錯誤：'",
+      "count": 1
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "old": "'No items to fill!'",
+      "new": "'沒有可填充的物件！'",
+      "count": 1
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "old": "\"Got a bad path. What's going on?\"",
+      "new": "\"路徑無效，請檢查選取物件。\"",
+      "count": 1
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "old": "$margins = prompt('Enter the margin - top right bottom left. Units mm, px. Separator space', $margins).toLowerCase();",
+      "new": "var marginInput = prompt('輸入上、右、下、左邊界留白，單位 mm 或 px，以空格分隔。', $margins);\n                if (marginInput !== null) $margins = marginInput.toLowerCase();",
+      "count": 1
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "old": "'Fit to artboard'",
+      "new": "'符合工作區域'",
+      "count": 1
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "old": "'Sort by Top to Bottom'",
+      "new": "'由上至下排序'",
+      "count": 1
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "old": "'Sort by Left to Right'",
+      "new": "'由左至右排序'",
+      "count": 1
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "old": "'Sort by Size (width + height) max to min'",
+      "new": "'依尺寸（寬＋高）由大至小排序'",
+      "count": 1
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "old": "'Sort by Width max to min'",
+      "new": "'依寬度由大至小排序'",
+      "count": 1
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "old": "'Sort by Height min to max'",
+      "new": "'依高度由小至大排序'",
+      "count": 1
+    },
+    {
+      "file": "03-01 底層剪裁遮色片.jsx",
+      "old": "'Please select objects on an unlocked and visible layer!'",
+      "new": "'請在未鎖定且可見的圖層選取物件！'",
+      "count": 1
+    },
+    {
+      "file": "03-01 底層剪裁遮色片.jsx",
+      "old": "'You must open at least one document.'",
+      "new": "'請先開啟至少一份文件。'",
+      "count": 1
+    },
+    {
+      "file": "03-01 底層剪裁遮色片.jsx",
+      "old": "'Please select two or more objects!'",
+      "new": "'請選取至少兩個物件！'",
+      "count": 1
+    },
+    {
+      "file": "03-02 修復複合路徑.jsx",
+      "old": "'This version of illustrator is not supported!'",
+      "new": "'不支援此 Illustrator 版本！'",
+      "count": 1
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "old": "\"There's a difference between width and\\n\"\n                   + \"height of foreground path. Continue?\"",
+      "new": "\"前景路徑的寬度與高度不相同。是否繼續？\"",
+      "count": 1
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "old": "'Please select PathItem or CompoundPathItem!'",
+      "new": "'請選取路徑或複合路徑！'",
+      "count": 1
+    },
+    {
+      "file": "04-04 隨機虛線效果.jsx",
+      "old": "'Please select items that contain a stroke!'",
+      "new": "'請選取含有筆畫的物件！'",
+      "count": 1
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "old": "'Script Error'",
+      "new": "'指令碼錯誤'",
+      "count": 1
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "old": "': on line '",
+      "new": "'：行號 '",
+      "count": 1
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "old": "\"Script Error\"",
+      "new": "\"指令碼錯誤\"",
+      "count": 1
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "old": "\": on line \"",
+      "new": "\"：行號 \"",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'Russian,Ukrainian,Português,English,Deutsch,French,Spanish,Italian,Danish'.split(',')",
+      "new": "[\"俄文\", \"烏克蘭文\", \"葡萄牙文\", \"英文\", \"德文\", \"法文\", \"西班牙文\", \"義大利文\", \"丹麥文\"]",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "__lang.selection.text",
+      "new": "calendarOriginalLabel(__lang.selection.text)",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'3x4,4x3,6x2-top,6x2-bottom,6|6,left-bottom,top-right,full-top,full-bottom,circle,circle-compact,full-columns,full-rows'.split(',')",
+      "new": "[\"3×4\", \"4×3\", \"6×2（上方）\", \"6×2（下方）\", \"左右各6\", \"左下\", \"右上\", \"滿版上方\", \"滿版下方\", \"圓形\", \"緊湊圓形\", \"滿版直欄\", \"滿版橫列\"]",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "__template.selection.text",
+      "new": "calendarOriginalLabel(__template.selection.text)",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'One Letter,Short Form,Full Word'.split(',')",
+      "new": "[\"單字母\", \"縮寫\", \"完整名稱\"]",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "__daysFormat.selection.text",
+      "new": "calendarOriginalLabel(__daysFormat.selection.text)",
+      "count": 2
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'Top,Bottom,Top & Bottom'.split(',')",
+      "new": "[\"上方\", \"下方\", \"上下兩側\"]",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "__daysPosition.selection.text",
+      "new": "calendarOriginalLabel(__daysPosition.selection.text)",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'Left,Right,Left & Right'.split(',')",
+      "new": "[\"左側\", \"右側\", \"左右兩側\"]",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "__weekNumbersPosition.selection.text",
+      "new": "calendarOriginalLabel(__weekNumbersPosition.selection.text)",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'None,Create New,Use Fill,Use Existing'.split(',')",
+      "new": "[\"無\", \"建立新形狀\", \"使用填色\", \"使用既有形狀\"]",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "shapesVal.selection.text",
+      "new": "calendarOriginalLabel(shapesVal.selection.text)",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "['European', 'American']",
+      "new": "[\"歐式\", \"美式\"]",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "__standart.selection.text",
+      "new": "calendarOriginalLabel(__standart.selection.text)",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "['Fit artboad', 'Artboard size', 'Selection fit', 'Selection size', 'Custom']",
+      "new": "[\"符合工作區域\", \"工作區域尺寸\", \"符合選取範圍\", \"選取範圍尺寸\", \"自訂\"]",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "__frameAutoSize.selection.text",
+      "new": "calendarOriginalLabel(__frameAutoSize.selection.text)",
+      "count": 5
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "function getCalendarData() {",
+      "new": "function calendarOriginalLabel(label) {\n    var labels = {\"俄文\": \"Russian\", \"烏克蘭文\": \"Ukrainian\", \"葡萄牙文\": \"Português\", \"英文\": \"English\", \"德文\": \"Deutsch\", \"法文\": \"French\", \"西班牙文\": \"Spanish\", \"義大利文\": \"Italian\", \"丹麥文\": \"Danish\", \"3×4\": \"3x4\", \"4×3\": \"4x3\", \"6×2（上方）\": \"6x2-top\", \"6×2（下方）\": \"6x2-bottom\", \"左右各6\": \"6|6\", \"左下\": \"left-bottom\", \"右上\": \"top-right\", \"滿版上方\": \"full-top\", \"滿版下方\": \"full-bottom\", \"圓形\": \"circle\", \"緊湊圓形\": \"circle-compact\", \"滿版直欄\": \"full-columns\", \"滿版橫列\": \"full-rows\", \"單字母\": \"One Letter\", \"縮寫\": \"Short Form\", \"完整名稱\": \"Full Word\", \"上方\": \"Top\", \"下方\": \"Bottom\", \"上下兩側\": \"Top & Bottom\", \"左側\": \"Left\", \"右側\": \"Right\", \"左右兩側\": \"Left & Right\", \"無\": \"None\", \"建立新形狀\": \"Create New\", \"使用填色\": \"Use Fill\", \"使用既有形狀\": \"Use Existing\", \"歐式\": \"European\", \"美式\": \"American\", \"符合工作區域\": \"Fit artboad\", \"工作區域尺寸\": \"Artboard size\", \"符合選取範圍\": \"Selection fit\", \"選取範圍尺寸\": \"Selection size\", \"自訂\": \"Custom\"};\n    return labels.hasOwnProperty(label) ? labels[label] : label;\n}\n\nfunction getCalendarData() {",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'Save position?'",
+      "new": "'是否儲存位置？'",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'Sorry, calendar not found! Create new?'",
+      "new": "'找不到月曆，是否建立新的月曆？'",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'Calendar not found!'",
+      "new": "'找不到月曆！'",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "'自動建立月曆' + scriptName + copyright",
+      "new": "'替換月曆' + copyright",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "$margins = prompt('Enter the margin - [ top, right, bottom, left ]. Units mm, px. Separator space', $margins, 'Enter the Margin').toLowerCase();",
+      "new": "var entered = prompt('輸入上、右、下、左的邊界留白，單位 mm 或 px，以空格分隔。', $margins, '設定邊界留白');\n                        if (entered !== null) $margins = entered.toLowerCase();",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "old": "$paddings = prompt('Enter the padding - [ top, right, bottom, left ]. Units mm, px. Separator space', $paddings, 'Enter the Padding').toLowerCase();",
+      "new": "var entered = prompt('輸入上、右、下、左的內距，單位 mm 或 px，以空格分隔。', $paddings, '設定內距');\n                        if (entered !== null) $paddings = entered.toLowerCase();",
+      "count": 1
+    }
+  ],
+  "syntax": [
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "01-02 環形物件排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "01-07 物件分組與套版.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "02-01 工作區域物件移至新圖層.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "02-02 工作區域與物件同步縮放.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "02-04 依選取物件建立工作區域.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "02-05 建立工作區域矩形.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "02-06 裁切工作區域外物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "03-01 底層剪裁遮色片.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "03-02 修復複合路徑.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "03-03 路徑內縮偏移.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "03-04 物件切片.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "03-05 拼圖剪裁工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "03-06 批次替換物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "04-01 爆炸效果工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "04-03 長陰影效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "04-04 隨機虛線效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "04-06 故障藝術效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "05-01 批次編輯文字.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "05-02 關閉其他文件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "05-04 文件最佳化清理.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "05-06 跨文件色票轉移.jsx",
+      "pass": true,
+      "error": ""
+    }
+  ],
+  "limitations": [
+    "No Illustrator runtime test",
+    "Calendar output language options unchanged; Traditional Chinese calendar output not added",
+    "Residual dynamic and library strings not exhaustively verified"
+  ]
+}

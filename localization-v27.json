@@ -1,0 +1,514 @@
+{
+  "changes": [
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "before": "btSend: ",
+      "after": "訊息傳送失敗（btSend）：",
+      "count": 1
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "before": "body() >> match(/distribute/):",
+      "after": "分布運算失敗（distribute）：",
+      "count": 1
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "before": "button.onDraw: ",
+      "after": "按鈕繪製錯誤（onDraw）：",
+      "count": 1
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "before": "createIconButton:",
+      "after": "建立圖示按鈕失敗（createIconButton）：",
+      "count": 1
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "before": "editTextBrothersValues:",
+      "after": "同步欄位數值失敗（editTextBrothersValues）：",
+      "count": 1
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "before": "scriptUISetFont:",
+      "after": "設定介面字型失敗（scriptUISetFont）：",
+      "count": 1
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "before": "onClickButtonAlign:",
+      "after": "對齊操作失敗（onClickButtonAlign）：",
+      "count": 1
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "before": "changeDropDownElementList: ",
+      "after": "更新下拉清單失敗（changeDropDownElementList）：",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "before": "button.onDraw: ",
+      "after": "按鈕繪製錯誤（onDraw）：",
+      "count": 1
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "before": "createIconButton:",
+      "after": "建立圖示按鈕失敗（createIconButton）：",
+      "count": 1
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "before": "Please select 2 or more objects",
+      "after": "請選取至少兩個物件",
+      "count": 1
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "before": "The filling object must be PathItem or CompoundPathItem! [",
+      "after": "填充物件必須是路徑或複合路徑！[",
+      "count": 1
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "before": "Bad line:",
+      "after": "無法建立線段：",
+      "count": 1
+    },
+    {
+      "file": "01-07 物件分組與套版.jsx",
+      "before": "scriptName + ' setting'",
+      "after": "'套版設定'",
+      "count": 1
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "before": ": an unknown error has occurred.",
+      "after": "：發生未知錯誤。",
+      "count": 1
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "before": "Would you like to see more information?",
+      "after": "是否查看詳細資訊？",
+      "count": 1
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "before": "Unknown Error",
+      "after": "未知錯誤",
+      "count": 1
+    },
+    {
+      "file": "03-02 修復複合路徑.jsx",
+      "before": "Compound path items looks fine ;)",
+      "after": "複合路徑檢查正常。",
+      "count": 1
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "before": "ERROR:\\n",
+      "after": "錯誤：\\n",
+      "count": 1
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "before": "ERROR: fail to convert the expression to a positive number.",
+      "after": "錯誤：無法將算式轉換為正數。",
+      "count": 1
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "before": "this.selection.text === 'Custom'",
+      "after": "this.selection.index === 4",
+      "count": 1
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "before": ": an unknown error has occurred.",
+      "after": "：發生未知錯誤。",
+      "count": 1
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "before": "Would you like to see more information?",
+      "after": "是否查看詳細資訊？",
+      "count": 1
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "before": "Unknown Error",
+      "after": "未知錯誤",
+      "count": 1
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "before": "btSend: ",
+      "after": "訊息傳送失敗（btSend）：",
+      "count": 1
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "before": "button.onDraw: ",
+      "after": "按鈕繪製錯誤（onDraw）：",
+      "count": 1
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "before": "createIconButton:",
+      "after": "建立圖示按鈕失敗（createIconButton）：",
+      "count": 1
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "before": "editTextBrothersValues:",
+      "after": "同步欄位數值失敗（editTextBrothersValues）：",
+      "count": 1
+    },
+    {
+      "file": "AI_PS_Library.js",
+      "before": "Actions do not support current language! Only \"en_..\"",
+      "after": "此動作僅支援英文版 Illustrator（en_..），不支援目前的介面語言！",
+      "count": 1
+    },
+    {
+      "file": "AI_PS_Library.js",
+      "before": "Error \"Document color type\" message: ",
+      "after": "文件色彩模式錯誤： ",
+      "count": 1
+    }
+  ],
+  "audit": [
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "candidates": []
+    },
+    {
+      "file": "01-02 環形物件排列.jsx",
+      "candidates": []
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "candidates": []
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "candidates": []
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "candidates": []
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "candidates": []
+    },
+    {
+      "file": "01-07 物件分組與套版.jsx",
+      "candidates": []
+    },
+    {
+      "file": "02-01 工作區域物件移至新圖層.jsx",
+      "candidates": []
+    },
+    {
+      "file": "02-02 工作區域與物件同步縮放.jsx",
+      "candidates": []
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "candidates": []
+    },
+    {
+      "file": "02-04 依選取物件建立工作區域.jsx",
+      "candidates": []
+    },
+    {
+      "file": "02-05 建立工作區域矩形.jsx",
+      "candidates": []
+    },
+    {
+      "file": "02-06 裁切工作區域外物件.jsx",
+      "candidates": []
+    },
+    {
+      "file": "03-01 底層剪裁遮色片.jsx",
+      "candidates": []
+    },
+    {
+      "file": "03-02 修復複合路徑.jsx",
+      "candidates": []
+    },
+    {
+      "file": "03-03 路徑內縮偏移.jsx",
+      "candidates": []
+    },
+    {
+      "file": "03-04 物件切片.jsx",
+      "candidates": []
+    },
+    {
+      "file": "03-05 拼圖剪裁工具.jsx",
+      "candidates": []
+    },
+    {
+      "file": "03-06 批次替換物件.jsx",
+      "candidates": []
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "candidates": []
+    },
+    {
+      "file": "04-01 爆炸效果工具.jsx",
+      "candidates": []
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "candidates": []
+    },
+    {
+      "file": "04-03 長陰影效果.jsx",
+      "candidates": []
+    },
+    {
+      "file": "04-04 隨機虛線效果.jsx",
+      "candidates": []
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "candidates": [
+        {
+          "line": 410,
+          "reason": "長行需另行人工審查"
+        }
+      ]
+    },
+    {
+      "file": "04-06 故障藝術效果.jsx",
+      "candidates": []
+    },
+    {
+      "file": "05-01 批次編輯文字.jsx",
+      "candidates": []
+    },
+    {
+      "file": "05-02 關閉其他文件.jsx",
+      "candidates": []
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "candidates": []
+    },
+    {
+      "file": "05-04 文件最佳化清理.jsx",
+      "candidates": []
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "candidates": []
+    },
+    {
+      "file": "05-06 跨文件色票轉移.jsx",
+      "candidates": [
+        {
+          "line": 11,
+          "reason": "長行需另行人工審查"
+        }
+      ]
+    },
+    {
+      "file": "AI_PS_Library.js",
+      "candidates": []
+    }
+  ],
+  "syntax": [
+    {
+      "file": "extension/jsx/host.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-01 進階物件對齊.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-02 環形物件排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-03 批次複製物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-04 區域填充排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-05 網格排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-06 多物件整齊排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-07 物件分組與套版.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-01 工作區域物件移至新圖層.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-02 工作區域與物件同步縮放.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-03 工作區域與物件同步旋轉.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-04 依選取物件建立工作區域.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-05 建立工作區域矩形.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-06 裁切工作區域外物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-01 底層剪裁遮色片.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-02 修復複合路徑.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-03 路徑內縮偏移.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-04 物件切片.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-05 拼圖剪裁工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-06 批次替換物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-07 任意角點圓角.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-01 爆炸效果工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-02 自動建立月曆.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-03 長陰影效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-04 隨機虛線效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-05 物件隨機變化.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-06 故障藝術效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-01 批次編輯文字.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-02 關閉其他文件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-03 SVG程式碼匯入.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-04 文件最佳化清理.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-05 多功能輔助工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-06 跨文件色票轉移.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/libraries/AI_PS_Library.js",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/panel.js",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/tools.js",
+      "pass": true,
+      "error": ""
+    }
+  ],
+  "limitations": [
+    "候選掃描非完整語義審查；長行、間接及動態字串尚須人工確認。",
+    "未執行 Illustrator 或 PowerShell。"
+  ]
+}

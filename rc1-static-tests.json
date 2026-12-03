@@ -1,0 +1,188 @@
+{
+  "syntax": [
+    {
+      "file": "extension/jsx/host.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-01 進階物件對齊.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-02 環形物件排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-03 批次複製物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-04 區域填充排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-05 網格排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-06 多物件整齊排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/01-07 物件分組與套版.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-01 工作區域物件移至新圖層.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-02 工作區域與物件同步縮放.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-03 工作區域與物件同步旋轉.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-04 依選取物件建立工作區域.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-05 建立工作區域矩形.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/02-06 裁切工作區域外物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-01 底層剪裁遮色片.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-02 修復複合路徑.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-03 路徑內縮偏移.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-04 物件切片.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-05 拼圖剪裁工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-06 批次替換物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/03-07 任意角點圓角.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-01 爆炸效果工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-02 自動建立月曆.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-03 長陰影效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-04 隨機虛線效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-05 物件隨機變化.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/04-06 故障藝術效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-01 批次編輯文字.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-02 關閉其他文件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-03 SVG程式碼匯入.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-04 文件最佳化清理.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-05 多功能輔助工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/05-06 跨文件色票轉移.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/jsx/scripts/libraries/AI_PS_Library.js",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/panel.js",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "extension/tools.js",
+      "pass": true,
+      "error": ""
+    }
+  ],
+  "payload_files": 38,
+  "mapping": true,
+  "host_mock": "pass",
+  "runtime_tested": false
+}

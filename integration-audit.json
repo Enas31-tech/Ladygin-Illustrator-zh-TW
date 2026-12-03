@@ -1,0 +1,1233 @@
+{
+  "syntax": [
+    {
+      "file": "jsx/host.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/01-01 進階物件對齊.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/01-02 環形物件排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/01-03 批次複製物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/01-04 區域填充排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/01-05 網格排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/01-06 多物件整齊排列.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/01-07 物件分組與套版.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/02-01 工作區域物件移至新圖層.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/02-02 工作區域與物件同步縮放.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/02-03 工作區域與物件同步旋轉.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/02-04 依選取物件建立工作區域.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/02-05 建立工作區域矩形.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/02-06 裁切工作區域外物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/03-01 底層剪裁遮色片.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/03-02 修復複合路徑.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/03-03 路徑內縮偏移.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/03-04 物件切片.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/03-05 拼圖剪裁工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/03-06 批次替換物件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/03-07 任意角點圓角.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/04-01 爆炸效果工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/04-02 自動建立月曆.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/04-03 長陰影效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/04-04 隨機虛線效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/04-05 物件隨機變化.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/04-06 故障藝術效果.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/05-01 批次編輯文字.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/05-02 關閉其他文件.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/05-03 SVG程式碼匯入.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/05-04 文件最佳化清理.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/05-05 多功能輔助工具.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/05-06 跨文件色票轉移.jsx",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "jsx/scripts/libraries/AI_PS_Library.js",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "panel.js",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "tools.js",
+      "pass": true,
+      "error": ""
+    }
+  ],
+  "tool_mapping": true,
+  "payload_files": 38,
+  "ui_candidates": [
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 17,
+      "excerpt": "alert(err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 110,
+      "excerpt": "alert('訊息傳送失敗（btSend）：' + err.body);",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 226,
+      "excerpt": "alert('請先選取物件！');",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 827,
+      "excerpt": "alert('分布運算失敗（distribute）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 896,
+      "excerpt": "var win = new Window('palette', '進階物件對齊' + copyright, undefined, { borderless: false, closeButton: true });",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 1014,
+      "excerpt": "var themeWindow = userWindow || new Window('palette', '介面主題');",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 1154,
+      "excerpt": "if (options.helpTip) button.helpTip = options.helpTip;",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 1201,
+      "excerpt": "alert('按鈕繪製錯誤（onDraw）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 1207,
+      "excerpt": "alert('建立圖示按鈕失敗（createIconButton）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 1290,
+      "excerpt": "alert('同步欄位數值失敗（editTextBrothersValues）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 1363,
+      "excerpt": "alert('設定介面字型失敗（scriptUISetFont）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 1401,
+      "excerpt": "alert('對齊操作失敗（onClickButtonAlign）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 1588,
+      "excerpt": "text: dropDownElement.selection.text",
+      "truncated": false
+    },
+    {
+      "file": "01-01 進階物件對齊.jsx",
+      "line": 1606,
+      "excerpt": "alert('更新下拉清單失敗（changeDropDownElementList）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-02 環形物件排列.jsx",
+      "line": 12,
+      "excerpt": "$.errorMessage = function (err) {alert(err + '\\n' + err.line);};",
+      "truncated": false
+    },
+    {
+      "file": "01-02 環形物件排列.jsx",
+      "line": 190,
+      "excerpt": "var win = new Window('dialog', '環形物件排列' + copyright);",
+      "truncated": false
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "line": 18,
+      "excerpt": "alert(err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "line": 219,
+      "excerpt": "alert('錯誤：' + err.body);",
+      "truncated": false
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "line": 448,
+      "excerpt": "var themeWindow = userWindow || new Window('palette', '介面主題');",
+      "truncated": false
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "line": 588,
+      "excerpt": "if (options.helpTip) button.helpTip = options.helpTip;",
+      "truncated": false
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "line": 635,
+      "excerpt": "alert('按鈕繪製錯誤（onDraw）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "line": 641,
+      "excerpt": "alert('建立圖示按鈕失敗（createIconButton）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "01-03 批次複製物件.jsx",
+      "line": 646,
+      "excerpt": "var win = new Window('palette', '批次複製物件' + copyright, undefined, { borderless: false, closeButton: true });",
+      "truncated": false
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "line": 14,
+      "excerpt": "alert('請選取至少兩個物件');",
+      "truncated": false
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "line": 46,
+      "excerpt": "var win = new Window('dialog', '區域填充排列 \\u00A9 www.ladyginpro.ru');",
+      "truncated": false
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "line": 144,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "line": 148,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "line": 191,
+      "excerpt": "return alert('填充物件必須是路徑或複合路徑！[' + object.typename + ']');",
+      "truncated": false
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "line": 196,
+      "excerpt": "return alert('沒有可填充的物件！');",
+      "truncated": false
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "line": 232,
+      "excerpt": "if (outerPath == null){alert (\"路徑無效，請檢查選取物件。\");}",
+      "truncated": false
+    },
+    {
+      "file": "01-04 區域填充排列.jsx",
+      "line": 347,
+      "excerpt": "function drawLine (a,b){var p = app.activeDocument.pathItems.add();try {p.setEntirePath ([ a,b ]);p.strokeWidth = 0.1;} catch (e){alert (\"無法建立線段：\\ra=\"+a+\"\\rb=\"+b);}return p;}",
+      "truncated": false
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "line": 12,
+      "excerpt": "$.errorMessage = function (err) {alert(err + '\\n' + err.line);};",
+      "truncated": false
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "line": 368,
+      "excerpt": "var win = new Window('dialog', '網格排列' + copyright),",
+      "truncated": false
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "line": 534,
+      "excerpt": "var marginInput = prompt('輸入上、右、下、左邊界留白，單位 mm 或 px，以空格分隔。', $margins);",
+      "truncated": false
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "line": 539,
+      "excerpt": "fitToArtButton.helpTip = '符合工作區域';",
+      "truncated": false
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "line": 551,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "01-05 網格排列.jsx",
+      "line": 555,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "line": 21,
+      "excerpt": "win = new Window('dialog', '多物件整齊排列' + ' \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "line": 85,
+      "excerpt": "sortByY.helpTip = '由上至下排序';",
+      "truncated": false
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "line": 86,
+      "excerpt": "sortByX.helpTip = '由左至右排序';",
+      "truncated": false
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "line": 87,
+      "excerpt": "sortByS.helpTip = '依尺寸（寬＋高）由大至小排序';",
+      "truncated": false
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "line": 88,
+      "excerpt": "sortByW.helpTip = '依寬度由大至小排序';",
+      "truncated": false
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "line": 89,
+      "excerpt": "sortByH.helpTip = '依高度由小至大排序';",
+      "truncated": false
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "line": 104,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "01-06 多物件整齊排列.jsx",
+      "line": 108,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "01-07 物件分組與套版.jsx",
+      "line": 13,
+      "excerpt": "$.errorMessage = function (err) {alert(err + '\\n' + err.line);};",
+      "truncated": false
+    },
+    {
+      "file": "01-07 物件分組與套版.jsx",
+      "line": 48,
+      "excerpt": "win = new Window('dialog', '物件分組與套版' + copyright);",
+      "truncated": false
+    },
+    {
+      "file": "01-07 物件分組與套版.jsx",
+      "line": 265,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "01-07 物件分組與套版.jsx",
+      "line": 269,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "02-01 工作區域物件移至新圖層.jsx",
+      "line": 89,
+      "excerpt": "var win = new Window('dialog', '工作區域物件移至新圖層 \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "02-01 工作區域物件移至新圖層.jsx",
+      "line": 123,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "02-01 工作區域物件移至新圖層.jsx",
+      "line": 127,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "02-02 工作區域與物件同步縮放.jsx",
+      "line": 167,
+      "excerpt": "var win = new Window('dialog', '工作區域與物件同步縮放 \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "02-02 工作區域與物件同步縮放.jsx",
+      "line": 212,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "02-02 工作區域與物件同步縮放.jsx",
+      "line": 216,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "line": 29,
+      "excerpt": "var dlg = new Window('dialog', '工作區域與物件同步旋轉' + ' ver.' + scriptVersion + ' \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "line": 56,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "line": 59,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "line": 166,
+      "excerpt": "if (confirm(scriptName + '：發生未知錯誤。\\n' +",
+      "truncated": false
+    },
+    {
+      "file": "02-03 工作區域與物件同步旋轉.jsx",
+      "line": 168,
+      "excerpt": "alert(err + '：行號 ' + err.line, '指令碼錯誤', true);",
+      "truncated": false
+    },
+    {
+      "file": "02-04 依選取物件建立工作區域.jsx",
+      "line": 12,
+      "excerpt": "$.errorMessage = function (err) {alert(err + '\\n' + err.line);};",
+      "truncated": false
+    },
+    {
+      "file": "02-04 依選取物件建立工作區域.jsx",
+      "line": 54,
+      "excerpt": "var win = new Window('dialog', '依選取物件建立工作區域 \\u00A9 www.ladyginpro.ru');",
+      "truncated": false
+    },
+    {
+      "file": "02-04 依選取物件建立工作區域.jsx",
+      "line": 127,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "02-04 依選取物件建立工作區域.jsx",
+      "line": 131,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "02-05 建立工作區域矩形.jsx",
+      "line": 70,
+      "excerpt": "var win = new Window('dialog', '建立工作區域矩形 \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "02-05 建立工作區域矩形.jsx",
+      "line": 96,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "02-05 建立工作區域矩形.jsx",
+      "line": 100,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "02-06 裁切工作區域外物件.jsx",
+      "line": 121,
+      "excerpt": "var win = new Window('dialog', '裁切工作區域外物件 \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "02-06 裁切工作區域外物件.jsx",
+      "line": 212,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "02-06 裁切工作區域外物件.jsx",
+      "line": 216,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "02-06 裁切工作區域外物件.jsx",
+      "line": 494,
+      "excerpt": "}catch(err) {alert(err + '\\n' + err.line);}",
+      "truncated": false
+    },
+    {
+      "file": "02-06 裁切工作區域外物件.jsx",
+      "line": 593,
+      "excerpt": "resolutionValue.text = (resolutionList.selection.index === resolutionList.items.length - 2 ? docResolution : (resolutionList.selection.index === resolutionList.items.length - 1 ? resolutionValue.text : resolutionList.selection.text.replace(/[^0-9]/gim,'')));",
+      "truncated": false
+    },
+    {
+      "file": "03-01 底層剪裁遮色片.jsx",
+      "line": 11,
+      "excerpt": "alert('請在未鎖定且可見的圖層選取物件！');",
+      "truncated": false
+    },
+    {
+      "file": "03-01 底層剪裁遮色片.jsx",
+      "line": 38,
+      "excerpt": "alert('請先開啟至少一份文件。');",
+      "truncated": false
+    },
+    {
+      "file": "03-01 底層剪裁遮色片.jsx",
+      "line": 40,
+      "excerpt": "alert('請選取至少兩個物件！');",
+      "truncated": false
+    },
+    {
+      "file": "03-02 修復複合路徑.jsx",
+      "line": 13,
+      "excerpt": "var win = new Window('dialog', '修復複合路徑 \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "03-02 修復複合路徑.jsx",
+      "line": 32,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "03-02 修復複合路徑.jsx",
+      "line": 36,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "03-02 修復複合路徑.jsx",
+      "line": 101,
+      "excerpt": "alert('複合路徑檢查正常。');",
+      "truncated": false
+    },
+    {
+      "file": "03-02 修復複合路徑.jsx",
+      "line": 105,
+      "excerpt": "alert('不支援此 Illustrator 版本！');",
+      "truncated": false
+    },
+    {
+      "file": "03-03 路徑內縮偏移.jsx",
+      "line": 121,
+      "excerpt": "var win = new Window('dialog', '路徑內縮偏移' + copyright);",
+      "truncated": false
+    },
+    {
+      "file": "03-03 路徑內縮偏移.jsx",
+      "line": 167,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "03-03 路徑內縮偏移.jsx",
+      "line": 171,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "03-03 路徑內縮偏移.jsx",
+      "line": 187,
+      "excerpt": "}catch(err){alert(err + '\\n' + err.line);}",
+      "truncated": false
+    },
+    {
+      "file": "03-04 物件切片.jsx",
+      "line": 12,
+      "excerpt": "$.errorMessage = function (err) {alert(err + '\\n' + err.line);};",
+      "truncated": false
+    },
+    {
+      "file": "03-04 物件切片.jsx",
+      "line": 180,
+      "excerpt": "catch(e){alert(e+'\\n'+e.line);}",
+      "truncated": false
+    },
+    {
+      "file": "03-04 物件切片.jsx",
+      "line": 192,
+      "excerpt": "var win = new Window('dialog', '物件切片' + copyright),",
+      "truncated": false
+    },
+    {
+      "file": "03-06 批次替換物件.jsx",
+      "line": 18,
+      "excerpt": "var win = new Window('dialog', '批次替換物件' + ' \\u00A9 www.ladyginpro.ru');",
+      "truncated": false
+    },
+    {
+      "file": "03-06 批次替換物件.jsx",
+      "line": 68,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "03-06 批次替換物件.jsx",
+      "line": 72,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "line": 145,
+      "excerpt": "alert(\"錯誤：\\n\" + e.description);",
+      "truncated": false
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "line": 150,
+      "excerpt": "alert(\"\\n錯誤：無法將算式轉換為正數。\");",
+      "truncated": false
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "line": 317,
+      "excerpt": "&& !confirm(\"前景路徑的寬度與高度不相同。是否繼續？\")){",
+      "truncated": false
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "line": 657,
+      "excerpt": "win = new Window('dialog', '任意角點圓角 \\u00A9 SATO Hiroyuki (UI: Alexander Ladygin)');",
+      "truncated": false
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "line": 725,
+      "excerpt": "alert(e);",
+      "truncated": false
+    },
+    {
+      "file": "03-07 任意角點圓角.jsx",
+      "line": 775,
+      "excerpt": "alert('請選取路徑或複合路徑！');",
+      "truncated": false
+    },
+    {
+      "file": "04-01 爆炸效果工具.jsx",
+      "line": 12,
+      "excerpt": "$.errorMessage = function (err) {alert(err + '\\n' + err.line);};",
+      "truncated": false
+    },
+    {
+      "file": "04-01 爆炸效果工具.jsx",
+      "line": 66,
+      "excerpt": "alert(f);",
+      "truncated": false
+    },
+    {
+      "file": "04-01 爆炸效果工具.jsx",
+      "line": 84,
+      "excerpt": "alert(e + '\\n' + e.line);",
+      "truncated": false
+    },
+    {
+      "file": "04-01 爆炸效果工具.jsx",
+      "line": 114,
+      "excerpt": "var win = new Window('dialog', '爆炸效果工具' + copyright);",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 12,
+      "excerpt": "$.errorMessage = function (err) {alert(err + '\\n' + err.line);};",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 1456,
+      "excerpt": "isSavePos = confirm('是否儲存位置？');",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 1751,
+      "excerpt": "if (confirm('找不到月曆，是否建立新的月曆？')) {",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 1846,
+      "excerpt": "var win = new Window('dialog', '自動建立月曆' + copyright),",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 1957,
+      "excerpt": "var val = this.selection && calendarOriginalLabel(this.selection.text) === 'Custom';",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2002,
+      "excerpt": "var entered = prompt('輸入上、右、下、左的邊界留白，單位 mm 或 px，以空格分隔。', $margins, '設定邊界留白');",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2008,
+      "excerpt": "var entered = prompt('輸入上、右、下、左的內距，單位 mm 或 px，以空格分隔。', $paddings, '設定內距');",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2127,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2131,
+      "excerpt": "replaceButton.helpTip = '替換內容，但保留寬度、高度、位置、形狀及樣式';",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2147,
+      "excerpt": "alert('找不到月曆！');",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2152,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2156,
+      "excerpt": "var winForReplace = new Window('dialog', '替換月曆' + copyright);",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2183,
+      "excerpt": "var symbol = activeDocument.symbols.getByName(winForReplaceSymbols.selection.text);",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2184,
+      "excerpt": "var layer = activeDocument.layers.getByName(layersWithCalendar.selection.text);",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2227,
+      "excerpt": "winForReplaceButtonCancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2233,
+      "excerpt": "winForReplaceButtonOK.helpTip = '替換月曆';",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2235,
+      "excerpt": "var layer = activeDocument.layers.getByName(layersWithCalendar.selection.text);",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2333,
+      "excerpt": "var val = calendarOriginalLabel(__frameAutoSize.selection.text) === 'Custom';",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2348,
+      "excerpt": "width: (calendarOriginalLabel(__frameAutoSize.selection.text) === 'Custom' ? __frameWidth.text.replace(/ /g, '') : calendarOriginalLabel(__frameAutoSize.selection.text).replace(/ /g, '').toLowerCase()),",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2349,
+      "excerpt": "height: (calendarOriginalLabel(__frameAutoSize.selection.text) === 'Custom' ? __frameHeight.text.replace(/ /g, '') : calendarOriginalLabel(__frameAutoSize.selection.text).replace(/ /g, '').toLowerCase()),",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2351,
+      "excerpt": "$preset = (__daysPosition.selection.index === 2 ? 'days-title-top, days-title-bottom' : ('days-title-' + calendarOriginalLabel(__daysPosition.selection.text).toLowerCase()));",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2352,
+      "excerpt": "$preset += (__weekNumbersPosition.selection.index === 2 ? 'week-numbers-left, week-numbers-right' : ('week-numbers-' + calendarOriginalLabel(__weekNumbersPosition.selection.text).toLowerCase()));",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2355,
+      "excerpt": "SYSTEMNAMES.calendarName = layersWithCalendar.selection.text.slice(0, layersWithCalendar.selection.text.indexOf('_'));",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2356,
+      "excerpt": "SYSTEMNAMES.symbolName = (isSymbolsCollection && winForReplaceSymbols.selection.text);",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2359,
+      "excerpt": "SYSTEMNAMES.symbolName = ((isSymbolsCollection && shapesVal.selection.index > 1) && selectShape.selection.text);",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2371,
+      "excerpt": "language:       calendarOriginalLabel(__lang.selection.text).toLowerCase().slice(0,2),",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2376,
+      "excerpt": "shapes:         calendarOriginalLabel(shapesVal.selection.text).toLowerCase().replace(/ /g, '-'),",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2377,
+      "excerpt": "standart:       calendarOriginalLabel(__standart.selection.text) === 'European' ? 'eu' : 'us',",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2380,
+      "excerpt": "template:       calendarOriginalLabel(__template.selection.text).toLowerCase(),",
+      "truncated": false
+    },
+    {
+      "file": "04-02 自動建立月曆.jsx",
+      "line": 2381,
+      "excerpt": "daysFormat:     calendarOriginalLabel(__daysFormat.selection.text).slice(0,1).toLowerCase() + calendarOriginalLabel(__daysFormat.selection.text).replace(/ /g, '').slice(1),",
+      "truncated": false
+    },
+    {
+      "file": "04-03 長陰影效果.jsx",
+      "line": 182,
+      "excerpt": "win = new Window('dialog',  '長陰影效果 \\u00A9 www.ladyginpro.ru');",
+      "truncated": false
+    },
+    {
+      "file": "04-03 長陰影效果.jsx",
+      "line": 265,
+      "excerpt": "alert(err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "04-04 隨機虛線效果.jsx",
+      "line": 58,
+      "excerpt": "win = new Window('dialog', '隨機虛線效果 \\u00A9 UI (Alexander ladygin)');",
+      "truncated": false
+    },
+    {
+      "file": "04-04 隨機虛線效果.jsx",
+      "line": 229,
+      "excerpt": "alert('請選取含有筆畫的物件！');",
+      "truncated": false
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "line": 29,
+      "excerpt": "win = new Window('dialog', '物件隨機變化' + ' \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "line": 354,
+      "excerpt": "fixCompoundButton.helpTip = '整理複合路徑並解除群組，只保留路徑物件';",
+      "truncated": false
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "line": 363,
+      "excerpt": "undoButton.helpTip = '復原';",
+      "truncated": false
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "line": 368,
+      "excerpt": "reset.helpTip = '重設腳本結果';",
+      "truncated": false
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "line": 373,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "line": 377,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "line": 410,
+      "excerpt": "function LA(obj, callback, reverse) {if (!callback) {if (obj instanceof Array) {return obj;}else {var arr = $.getArr(obj);if (arr === obj) {if ($.isColor(obj)) {return obj;}else {return [obj];}}return arr;}}else if (callback instanceof Function) {var arr = $.getArr(obj);if (arr === obj) {arr = [obj];}if (reverse) {var i = arr.length;while (i--) cal",
+      "truncated": true
+    },
+    {
+      "file": "04-05 物件隨機變化.jsx",
+      "line": 482,
+      "excerpt": "alert('請先選取物件！');",
+      "truncated": false
+    },
+    {
+      "file": "04-06 故障藝術效果.jsx",
+      "line": 12,
+      "excerpt": "$.errorMessage = function (err) {alert(err + '\\n' + err.line);};",
+      "truncated": false
+    },
+    {
+      "file": "04-06 故障藝術效果.jsx",
+      "line": 185,
+      "excerpt": "var win = new Window('dialog', '故障藝術效果' + copyright),",
+      "truncated": false
+    },
+    {
+      "file": "05-01 批次編輯文字.jsx",
+      "line": 53,
+      "excerpt": "var win = new Window(\"dialog\", \"批次編輯文字\");",
+      "truncated": false
+    },
+    {
+      "file": "05-01 批次編輯文字.jsx",
+      "line": 71,
+      "excerpt": "alert(\"請先選取文字物件\");",
+      "truncated": false
+    },
+    {
+      "file": "05-02 關閉其他文件.jsx",
+      "line": 100,
+      "excerpt": "var win = new Window('dialog', '關閉其他文件 \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "05-02 關閉其他文件.jsx",
+      "line": 126,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "05-02 關閉其他文件.jsx",
+      "line": 130,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "line": 23,
+      "excerpt": "alert(\"錯誤：\\n請開啟文件後再試一次。\");",
+      "truncated": false
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "line": 31,
+      "excerpt": "var win = new Window(\"dialog\", \"SVG程式碼匯入 \\u00A9 www.ladyginpro.ru\", undefined),",
+      "truncated": false
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "line": 60,
+      "excerpt": "alert(\"尚未輸入 SVG 程式碼。\");",
+      "truncated": false
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "line": 94,
+      "excerpt": "if (confirm(scriptName + \"：發生未知錯誤。\\n\" +",
+      "truncated": false
+    },
+    {
+      "file": "05-03 SVG程式碼匯入.jsx",
+      "line": 96,
+      "excerpt": "alert(err + \"：行號 \" + err.line, \"指令碼錯誤\", true);",
+      "truncated": false
+    },
+    {
+      "file": "05-04 文件最佳化清理.jsx",
+      "line": 18,
+      "excerpt": "$.errorMessage = function (err) {alert(err + '\\n' + err.line);};",
+      "truncated": false
+    },
+    {
+      "file": "05-04 文件最佳化清理.jsx",
+      "line": 204,
+      "excerpt": "var win = new Window('dialog', '文件最佳化清理' + copyright);",
+      "truncated": false
+    },
+    {
+      "file": "05-04 文件最佳化清理.jsx",
+      "line": 228,
+      "excerpt": "checkExpandStyle.helpTip = '展開筆刷、符號及效果…';",
+      "truncated": false
+    },
+    {
+      "file": "05-04 文件最佳化清理.jsx",
+      "line": 243,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "05-04 文件最佳化清理.jsx",
+      "line": 247,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "line": 17,
+      "excerpt": "alert(err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "line": 110,
+      "excerpt": "alert('訊息傳送失敗（btSend）：' + err.body);",
+      "truncated": false
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "line": 163,
+      "excerpt": "var themeWindow = userWindow || new Window('palette', '介面主題');",
+      "truncated": false
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "line": 540,
+      "excerpt": "if (options.helpTip) button.helpTip = options.helpTip;",
+      "truncated": false
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "line": 587,
+      "excerpt": "alert('按鈕繪製錯誤（onDraw）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "line": 593,
+      "excerpt": "alert('建立圖示按鈕失敗（createIconButton）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "line": 677,
+      "excerpt": "alert('同步欄位數值失敗（editTextBrothersValues）：\\n' + err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "05-05 多功能輔助工具.jsx",
+      "line": 709,
+      "excerpt": "var win = new Window('palette', '多功能輔助工具' + copyright, undefined, { borderless: false, closeButton: true });",
+      "truncated": false
+    },
+    {
+      "file": "05-06 跨文件色票轉移.jsx",
+      "line": 11,
+      "excerpt": "function LA(obj, callback, reverse) {if (!callback) {if (obj instanceof Array) {return obj;}else {var arr = $.getArr(obj);if (arr === obj) {if ($.isColor(obj)) {return obj;}else {return [obj];}}return arr;}}else if (callback instanceof Function) {var arr = $.getArr(obj);if (arr === obj) {arr = [obj];}if (reverse) {var i = arr.length;while (i--) cal",
+      "truncated": true
+    },
+    {
+      "file": "05-06 跨文件色票轉移.jsx",
+      "line": 198,
+      "excerpt": "var win = new Window('dialog', '跨文件色票轉移 \\u00A9 www.ladyginpro.ru', undefined);",
+      "truncated": false
+    },
+    {
+      "file": "05-06 跨文件色票轉移.jsx",
+      "line": 213,
+      "excerpt": "cancel.helpTip = '按 Esc 鍵關閉';",
+      "truncated": false
+    },
+    {
+      "file": "05-06 跨文件色票轉移.jsx",
+      "line": 217,
+      "excerpt": "ok.helpTip = '按 Enter 鍵執行';",
+      "truncated": false
+    },
+    {
+      "file": "libraries/AI_PS_Library.js",
+      "line": 15,
+      "excerpt": "alert(err + '\\n' + err.line);",
+      "truncated": false
+    },
+    {
+      "file": "libraries/AI_PS_Library.js",
+      "line": 1769,
+      "excerpt": "alert('此動作僅支援英文版 Illustrator（en_..），不支援目前的介面語言！');",
+      "truncated": false
+    },
+    {
+      "file": "libraries/AI_PS_Library.js",
+      "line": 5508,
+      "excerpt": "alert(l);",
+      "truncated": false
+    }
+  ],
+  "note": "Candidate inventory only; not a complete translation audit."
+}

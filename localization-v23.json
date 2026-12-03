@@ -1,0 +1,769 @@
+{
+  "01-01 進階物件對齊.jsx": [
+    {
+      "window_title": "進階物件對齊",
+      "count": 1
+    },
+    {
+      "from": "'Please select objects!'",
+      "to": "'請先選取物件！'",
+      "count": 1
+    },
+    {
+      "from": "'Align by outer bounds'",
+      "to": "'依外部邊界對齊'",
+      "count": 1
+    },
+    {
+      "from": "\"Align by outer bounds\"",
+      "to": "\"依外部邊界對齊\"",
+      "count": 1
+    },
+    {
+      "from": "'Align Top Left'",
+      "to": "'對齊左上'",
+      "count": 1
+    },
+    {
+      "from": "'Align Top Center'",
+      "to": "'對齊上方置中'",
+      "count": 1
+    },
+    {
+      "from": "'Align Top Right'",
+      "to": "'對齊右上'",
+      "count": 1
+    },
+    {
+      "from": "'Align Middle Left'",
+      "to": "'對齊左側置中'",
+      "count": 1
+    },
+    {
+      "from": "'Align Center'",
+      "to": "'對齊置中'",
+      "count": 1
+    },
+    {
+      "from": "'Align Middle Right'",
+      "to": "'對齊右側置中'",
+      "count": 1
+    },
+    {
+      "from": "'Align Bottom Left'",
+      "to": "'對齊左下'",
+      "count": 1
+    },
+    {
+      "from": "'Align Bottom Center'",
+      "to": "'對齊下方置中'",
+      "count": 1
+    },
+    {
+      "from": "'Align Bottom Right'",
+      "to": "'對齊右下'",
+      "count": 1
+    },
+    {
+      "from": "'Align Left'",
+      "to": "'對齊靠左'",
+      "count": 1
+    },
+    {
+      "from": "'Align Right'",
+      "to": "'對齊靠右'",
+      "count": 1
+    },
+    {
+      "from": "'Align Top'",
+      "to": "'對齊靠上'",
+      "count": 1
+    },
+    {
+      "from": "'Align Bottom'",
+      "to": "'對齊靠下'",
+      "count": 1
+    },
+    {
+      "from": "'Align Horizontal Center'",
+      "to": "'對齊水平置中'",
+      "count": 1
+    },
+    {
+      "from": "'Align Vertical Center'",
+      "to": "'對齊垂直置中'",
+      "count": 1
+    },
+    {
+      "from": "'Distribute Spacing To Left'",
+      "to": "'向左分配間距'",
+      "count": 1
+    },
+    {
+      "from": "'Distribute Spacing To Right'",
+      "to": "'向右分配間距'",
+      "count": 1
+    },
+    {
+      "from": "'Distribute Spacing To Top'",
+      "to": "'向上分配間距'",
+      "count": 1
+    },
+    {
+      "from": "'Distribute Spacing To Bottom'",
+      "to": "'向下分配間距'",
+      "count": 1
+    },
+    {
+      "from": "'Distribute Horizontal'",
+      "to": "'水平分布'",
+      "count": 1
+    },
+    {
+      "from": "'Distribute Vertical'",
+      "to": "'垂直分布'",
+      "count": 1
+    },
+    {
+      "from": "'Geometric Bounds'",
+      "to": "'幾何邊界'",
+      "count": 1
+    },
+    {
+      "from": "'Visible Bounds'",
+      "to": "'可見邊界'",
+      "count": 1
+    },
+    {
+      "from": "boundsTypeDropdownList.selection.text.split(' ').shift().toLowerCase()",
+      "to": "['geometric','visible'][boundsTypeDropdownList.selection.index]",
+      "count": 1
+    },
+    {
+      "from": "keyObjectBoundsTypeDropdownList.selection.text.split(' ').shift().toLowerCase()",
+      "to": "['geometric','visible'][keyObjectBoundsTypeDropdownList.selection.index]",
+      "count": 1
+    }
+  ],
+  "01-02 環形物件排列.jsx": [
+    {
+      "window_title": "環形物件排列",
+      "count": 1
+    },
+    {
+      "from": "Direction: Up,Direction: Right,Direction: Down,Direction: Left",
+      "to": "方向：向上,方向：向右,方向：向下,方向：向左",
+      "count": 1
+    },
+    {
+      "from": "Position: Absolute,Position: Relative",
+      "to": "位置：絕對,位置：相對",
+      "count": 1
+    },
+    {
+      "from": "Bounds: Geometric,Bounds: Visible",
+      "to": "邊界：幾何,邊界：可見",
+      "count": 1
+    },
+    {
+      "from": "__bounds.selection.text.toLowerCase().replace('bounds: ', '')",
+      "to": "['geometric', 'visible'][__bounds.selection.index]",
+      "count": 1
+    },
+    {
+      "from": "__direction.selection.text.toLowerCase().replace('direction: ', '')",
+      "to": "['up', 'right', 'down', 'left'][__direction.selection.index]",
+      "count": 1
+    },
+    {
+      "from": "__pos.selection.text.toLowerCase().replace('position: ', '')",
+      "to": "['absolute', 'relative'][__pos.selection.index]",
+      "count": 1
+    }
+  ],
+  "01-03 批次複製物件.jsx": [
+    {
+      "window_title": "批次複製物件",
+      "count": 1
+    },
+    {
+      "from": "Position: Relative,Position: Absolute",
+      "to": "位置：相對,位置：絕對",
+      "count": 1
+    },
+    {
+      "from": "Bounds: Geometric,Bounds: Visible",
+      "to": "邊界：幾何,邊界：可見",
+      "count": 1
+    },
+    {
+      "from": "__bounds.selection.text.replace('Bounds: ', '').toLowerCase()",
+      "to": "['geometric', 'visible'][__bounds.selection.index]",
+      "count": 1
+    },
+    {
+      "from": "__position.selection.text.replace('Position: ', '').toLowerCase()",
+      "to": "['relative', 'absolute'][__position.selection.index]",
+      "count": 1
+    }
+  ],
+  "01-04 區域填充排列.jsx": [
+    {
+      "window_title": "Fillinger \\u00A9 www.ladyginpro.ru",
+      "to": "區域填充排列"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    }
+  ],
+  "01-05 網格排列.jsx": [
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    }
+  ],
+  "01-06 多物件整齊排列.jsx": [
+    {
+      "window_title": "多物件整齊排列",
+      "count": 1
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    },
+    {
+      "from": "['Left', 'Center', 'Right']",
+      "to": "['靠左', '水平置中', '靠右']",
+      "count": 1
+    },
+    {
+      "from": "positionX.selection.text.toLowerCase()",
+      "to": "['left', 'center', 'right'][positionX.selection.index]",
+      "count": 1
+    },
+    {
+      "from": "['Top', 'Middle', 'Bottom']",
+      "to": "['靠上', '垂直置中', '靠下']",
+      "count": 1
+    },
+    {
+      "from": "positionY.selection.text.toLowerCase()",
+      "to": "['top', 'middle', 'bottom'][positionY.selection.index]",
+      "count": 1
+    },
+    {
+      "from": "add('radiobutton', undefined, 'Y')",
+      "to": "add('radiobutton', undefined, 'Y 座標')",
+      "count": 1
+    },
+    {
+      "from": "add('radiobutton', undefined, 'X')",
+      "to": "add('radiobutton', undefined, 'X 座標')",
+      "count": 1
+    },
+    {
+      "from": "add('radiobutton', undefined, 'S')",
+      "to": "add('radiobutton', undefined, '面積')",
+      "count": 1
+    },
+    {
+      "from": "add('radiobutton', undefined, 'W')",
+      "to": "add('radiobutton', undefined, '寬度')",
+      "count": 1
+    },
+    {
+      "from": "add('radiobutton', undefined, 'H')",
+      "to": "add('radiobutton', undefined, '高度')",
+      "count": 1
+    }
+  ],
+  "01-07 物件分組與套版.jsx": [
+    {
+      "window_title": "物件分組與套版",
+      "count": 1
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    },
+    {
+      "from": "['Left', 'Center', 'Right']",
+      "to": "['靠左', '水平置中', '靠右']",
+      "count": 1
+    },
+    {
+      "from": "positionX.selection.text.toLowerCase()",
+      "to": "['left', 'center', 'right'][positionX.selection.index]",
+      "count": 1
+    },
+    {
+      "from": "['Top', 'Middle', 'Bottom']",
+      "to": "['靠上', '垂直置中', '靠下']",
+      "count": 1
+    },
+    {
+      "from": "positionY.selection.text.toLowerCase()",
+      "to": "['top', 'middle', 'bottom'][positionY.selection.index]",
+      "count": 1
+    }
+  ],
+  "02-01 工作區域物件移至新圖層.jsx": [
+    {
+      "window_title": "Artboards items move to new layer \\u00A9 www.ladyginpro.ru",
+      "to": "工作區域物件移至新圖層"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    }
+  ],
+  "02-02 工作區域與物件同步縮放.jsx": [
+    {
+      "window_title": "Resize artboard with objects \\u00A9 www.ladyginpro.ru",
+      "to": "工作區域與物件同步縮放"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    }
+  ],
+  "02-03 工作區域與物件同步旋轉.jsx": [
+    {
+      "window_title": "工作區域與物件同步旋轉",
+      "count": 1
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    },
+    {
+      "from": "' Artboards'",
+      "to": "' 個工作區域'",
+      "count": 1
+    }
+  ],
+  "02-04 依選取物件建立工作區域.jsx": [
+    {
+      "window_title": "Create artboard from the selection \\u00A9 www.ladyginpro.ru",
+      "to": "依選取物件建立工作區域"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    }
+  ],
+  "02-05 建立工作區域矩形.jsx": [
+    {
+      "window_title": "Rectangle On Art \\u00A9 www.ladyginpro.ru",
+      "to": "建立工作區域矩形"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    }
+  ],
+  "02-06 裁切工作區域外物件.jsx": [
+    {
+      "window_title": "Cropulka \\u00A9 www.ladyginpro.ru",
+      "to": "裁切工作區域外物件"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    },
+    {
+      "from": "'Screen (72 ppi)'",
+      "to": "'螢幕 (72 ppi)'",
+      "count": 1
+    },
+    {
+      "from": "'Medium (150 ppi)'",
+      "to": "'中等 (150 ppi)'",
+      "count": 1
+    },
+    {
+      "from": "'High (300 ppi)'",
+      "to": "'高 (300 ppi)'",
+      "count": 1
+    },
+    {
+      "from": "'Use Document Raster Effects Resolution'",
+      "to": "'使用文件點陣效果解析度'",
+      "count": 1
+    },
+    {
+      "from": "'Other'",
+      "to": "'其他'",
+      "count": 1
+    }
+  ],
+  "03-01 底層剪裁遮色片.jsx": [],
+  "03-02 修復複合路徑.jsx": [
+    {
+      "window_title": "CompoundFix \\u00A9 www.ladyginpro.ru",
+      "to": "修復複合路徑"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    }
+  ],
+  "03-03 路徑內縮偏移.jsx": [
+    {
+      "window_title": "路徑內縮偏移",
+      "count": 1
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    },
+    {
+      "from": "Round,Bevel,Miter",
+      "to": "圓角,斜角,尖角",
+      "count": 1
+    }
+  ],
+  "03-04 物件切片.jsx": [
+    {
+      "window_title": "物件切片",
+      "count": 1
+    },
+    {
+      "from": "Square,Circle",
+      "to": "方形,圓形",
+      "count": 1
+    },
+    {
+      "from": "__container.selection.text.toLowerCase()",
+      "to": "['square','circle'][__container.selection.index]",
+      "count": 1
+    }
+  ],
+  "03-05 拼圖剪裁工具.jsx": [],
+  "03-06 批次替換物件.jsx": [
+    {
+      "window_title": "批次替換物件",
+      "count": 1
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    }
+  ],
+  "03-07 任意角點圓角.jsx": [
+    {
+      "window_title": "Round Any Corner \\u00A9 SATO Hiroyuki (UI: Alexander Ladygin)",
+      "to": "任意角點圓角"
+    }
+  ],
+  "04-01 爆炸效果工具.jsx": [
+    {
+      "window_title": "爆炸效果工具",
+      "count": 1
+    }
+  ],
+  "04-02 自動建立月曆.jsx": [
+    {
+      "window_title": "自動建立月曆",
+      "count": 1
+    },
+    {
+      "window_title": "Replace / Extra settings: ",
+      "to": "自動建立月曆"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 2
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    },
+    {
+      "from": "'Replaces everything except width, height, position, shapes and styles'",
+      "to": "'替換內容，但保留寬度、高度、位置、形狀及樣式'",
+      "count": 1
+    },
+    {
+      "from": "'Replace calendar'",
+      "to": "'替換月曆'",
+      "count": 1
+    }
+  ],
+  "04-03 長陰影效果.jsx": [
+    {
+      "window_title": "Long shadow \\u00A9 www.ladyginpro.ru",
+      "to": "長陰影效果"
+    }
+  ],
+  "04-04 隨機虛線效果.jsx": [
+    {
+      "window_title": "Random dash \\u00A9 UI (Alexander ladygin)",
+      "to": "隨機虛線效果"
+    }
+  ],
+  "04-05 物件隨機變化.jsx": [
+    {
+      "window_title": "物件隨機變化",
+      "count": 1
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    },
+    {
+      "from": "'Please select object!'",
+      "to": "'請先選取物件！'",
+      "count": 1
+    },
+    {
+      "from": "'Normalize compound path items, remove groups - only path items'",
+      "to": "'整理複合路徑並解除群組，只保留路徑物件'",
+      "count": 1
+    },
+    {
+      "from": "'Undo'",
+      "to": "'復原'",
+      "count": 1
+    },
+    {
+      "from": "'Reset script result'",
+      "to": "'重設腳本結果'",
+      "count": 1
+    }
+  ],
+  "04-06 故障藝術效果.jsx": [],
+  "05-01 批次編輯文字.jsx": [
+    {
+      "window_title": "batchTextEdit",
+      "to": "批次編輯文字"
+    },
+    {
+      "from": "\"Please select textframes\"",
+      "to": "\"請先選取文字物件\"",
+      "count": 1
+    }
+  ],
+  "05-02 關閉其他文件.jsx": [
+    {
+      "window_title": "Force close others \\u00A9 www.ladyginpro.ru",
+      "to": "關閉其他文件"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    },
+    {
+      "from": "'Example: \"1, 2, 3\" or \"1, 2-5, 9\"'",
+      "to": "'範例：1, 2, 3 或 1, 2-5, 9'",
+      "count": 1
+    }
+  ],
+  "05-03 SVG程式碼匯入.jsx": [
+    {
+      "window_title": "Inline SVG To AI \\u00A9 www.ladyginpro.ru",
+      "to": "SVG程式碼匯入"
+    },
+    {
+      "from": "\"You didn't insert the SVG code.\"",
+      "to": "\"尚未輸入 SVG 程式碼。\"",
+      "count": 1
+    },
+    {
+      "from": "\"Error: \\nOpen a document and try again.\"",
+      "to": "\"錯誤：\\n請開啟文件後再試一次。\"",
+      "count": 1
+    }
+  ],
+  "05-04 文件最佳化清理.jsx": [
+    {
+      "window_title": "文件最佳化清理",
+      "count": 1
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    },
+    {
+      "from": "'Expand brushes, symbols, effects ...'",
+      "to": "'展開筆刷、符號及效果…'",
+      "count": 1
+    },
+    {
+      "from": "Locked items: Skip,Locked items: Unlock,Locked items: Remove",
+      "to": "鎖定物件：略過,鎖定物件：解除鎖定,鎖定物件：移除",
+      "count": 1
+    },
+    {
+      "from": "dlistLocked.selection.text.toLowerCase().replace(/ /g, '').replace('lockeditems:', '')",
+      "to": "['skip', 'unlock', 'remove'][dlistLocked.selection.index]",
+      "count": 1
+    },
+    {
+      "from": "Open paths: Join,Open paths: Remove,Open paths: Skip",
+      "to": "開放路徑：連接,開放路徑：移除,開放路徑：略過",
+      "count": 1
+    },
+    {
+      "from": "dlistOpenPaths.selection.text.toLowerCase().replace(/ /g, '').replace('openpaths:', '')",
+      "to": "['join', 'remove', 'skip'][dlistOpenPaths.selection.index]",
+      "count": 1
+    },
+    {
+      "from": "Guides: Skip,Guides: Remove,Guides: Move to new layer",
+      "to": "參考線：略過,參考線：移除,參考線：移至新圖層",
+      "count": 1
+    },
+    {
+      "from": "dlistGuides.selection.text.toLowerCase().replace(/ /g, '').replace('guides:', '')",
+      "to": "['skip', 'remove', 'movetonewlayer'][dlistGuides.selection.index]",
+      "count": 1
+    }
+  ],
+  "05-05 多功能輔助工具.jsx": [
+    {
+      "window_title": "多功能輔助工具",
+      "count": 1
+    },
+    {
+      "from": "'Clipping selection by artboard size'",
+      "to": "'依工作區域尺寸剪裁選取物件'",
+      "count": 1
+    },
+    {
+      "from": "'Close documents without active document'",
+      "to": "'關閉目前文件以外的文件'",
+      "count": 1
+    },
+    {
+      "from": "'Create rectangle by artboard size'",
+      "to": "'依工作區域尺寸建立矩形'",
+      "count": 1
+    },
+    {
+      "from": "'Ungroup all in selection'",
+      "to": "'解除選取範圍內所有群組'",
+      "count": 1
+    },
+    {
+      "from": "'Unlock all layers (in active layer or all layers)'",
+      "to": "'解除圖層鎖定（目前圖層或全部圖層）'",
+      "count": 1
+    }
+  ],
+  "05-06 跨文件色票轉移.jsx": [
+    {
+      "window_title": "Transfer swatches \\u00A9 www.ladyginpro.ru",
+      "to": "跨文件色票轉移"
+    },
+    {
+      "from": "'Press Esc to Close'",
+      "to": "'按 Esc 鍵關閉'",
+      "count": 1
+    },
+    {
+      "from": "'Press Enter to Run'",
+      "to": "'按 Enter 鍵執行'",
+      "count": 1
+    }
+  ]
+}

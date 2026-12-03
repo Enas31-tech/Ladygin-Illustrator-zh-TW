@@ -1,0 +1,4 @@
+# Keep packaged payload byte-identical across Windows and Linux.
+* -text
+*.png binary
+*.zip binary

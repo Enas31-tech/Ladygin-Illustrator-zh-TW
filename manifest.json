@@ -1,0 +1,130 @@
+﻿[
+  {
+    "original": "alignEx.jsx",
+    "localized": "01-01 進階物件對齊.jsx"
+  },
+  {
+    "original": "circular.jsx",
+    "localized": "01-02 環形物件排列.jsx"
+  },
+  {
+    "original": "duplicator.jsx",
+    "localized": "01-03 批次複製物件.jsx"
+  },
+  {
+    "original": "fillinger.jsx",
+    "localized": "01-04 區域填充排列.jsx"
+  },
+  {
+    "original": "griddder.jsx",
+    "localized": "01-05 網格排列.jsx"
+  },
+  {
+    "original": "harmonizer.jsx",
+    "localized": "01-06 多物件整齊排列.jsx"
+  },
+  {
+    "original": "setMaker.jsx",
+    "localized": "01-07 物件分組與套版.jsx"
+  },
+  {
+    "original": "artboardItemsMoveToNewLayer.jsx",
+    "localized": "02-01 工作區域物件移至新圖層.jsx"
+  },
+  {
+    "original": "artboardsResizeWithObjects.jsx",
+    "localized": "02-02 工作區域與物件同步縮放.jsx"
+  },
+  {
+    "original": "artboardsRotateWithObjects.jsx",
+    "localized": "02-03 工作區域與物件同步旋轉.jsx"
+  },
+  {
+    "original": "createArtboardsFromTheSelection.jsx",
+    "localized": "02-04 依選取物件建立工作區域.jsx"
+  },
+  {
+    "original": "createRectangleOnArtboard.jsx",
+    "localized": "02-05 建立工作區域矩形.jsx"
+  },
+  {
+    "original": "cropulka.jsx",
+    "localized": "02-06 裁切工作區域外物件.jsx"
+  },
+  {
+    "original": "clippBottom.jsx",
+    "localized": "03-01 底層剪裁遮色片.jsx"
+  },
+  {
+    "original": "compoundFix.jsx",
+    "localized": "03-02 修復複合路徑.jsx"
+  },
+  {
+    "original": "minusOffset.jsx",
+    "localized": "03-03 路徑內縮偏移.jsx"
+  },
+  {
+    "original": "niceSlice.jsx",
+    "localized": "03-04 物件切片.jsx"
+  },
+  {
+    "original": "puzzleClipper.jsx",
+    "localized": "03-05 拼圖剪裁工具.jsx"
+  },
+  {
+    "original": "replaceItems.jsx",
+    "localized": "03-06 批次替換物件.jsx"
+  },
+  {
+    "original": "round_any_corner.jsx",
+    "localized": "03-07 任意角點圓角.jsx"
+  },
+  {
+    "original": "bigBang.jsx",
+    "localized": "04-01 爆炸效果工具.jsx"
+  },
+  {
+    "original": "calendarikko.jsx",
+    "localized": "04-02 自動建立月曆.jsx"
+  },
+  {
+    "original": "long_shadow.jsx",
+    "localized": "04-03 長陰影效果.jsx"
+  },
+  {
+    "original": "random-dash.jsx",
+    "localized": "04-04 隨機虛線效果.jsx"
+  },
+  {
+    "original": "randomus.jsx",
+    "localized": "04-05 物件隨機變化.jsx"
+  },
+  {
+    "original": "rich_glitch.jsx",
+    "localized": "04-06 故障藝術效果.jsx"
+  },
+  {
+    "original": "batchTextEdit.jsx",
+    "localized": "05-01 批次編輯文字.jsx"
+  },
+  {
+    "original": "forceCloseOtherDocuments.jsx",
+    "localized": "05-02 關閉其他文件.jsx"
+  },
+  {
+    "original": "inlineSVGToAI.jsx",
+    "localized": "05-03 SVG程式碼匯入.jsx"
+  },
+  {
+    "original": "optimizero.jsx",
+    "localized": "05-04 文件最佳化清理.jsx"
+  },
+  {
+    "original": "smallWorker.jsx",
+    "localized": "05-05 多功能輔助工具.jsx"
+  },
+  {
+    "original": "transferSwatches.jsx",
+    "localized": "05-06 跨文件色票轉移.jsx"
+  }
+]

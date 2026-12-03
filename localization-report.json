@@ -1,0 +1,1171 @@
+[
+  {
+    "original": "alignEx.jsx",
+    "localized": "01-01 進階物件對齊.jsx",
+    "changes": [
+      [
+        "Margin:",
+        "邊界："
+      ],
+      [
+        "T:",
+        "上："
+      ],
+      [
+        "R:",
+        "右："
+      ],
+      [
+        "B:",
+        "下："
+      ],
+      [
+        "L:",
+        "左："
+      ],
+      [
+        "Key Object:",
+        "關鍵物件："
+      ],
+      [
+        "Align by key object Native",
+        "原生關鍵物件對齊"
+      ],
+      [
+        "Align by key object",
+        "依關鍵物件對齊"
+      ],
+      [
+        "Key object bounds:",
+        "關鍵物件邊界："
+      ],
+      [
+        "Align to selection",
+        "對齊選取範圍"
+      ],
+      [
+        "Align by bounds:",
+        "依邊界對齊："
+      ]
+    ]
+  },
+  {
+    "original": "circular.jsx",
+    "localized": "01-02 環形物件排列.jsx",
+    "changes": [
+      [
+        "Start angle:",
+        "起始角度："
+      ],
+      [
+        "End angle:",
+        "結束角度："
+      ],
+      [
+        "Rotate each items",
+        "旋轉各物件"
+      ],
+      [
+        "Rotate each items Random",
+        "隨機旋轉各物件"
+      ],
+      [
+        "Offset:",
+        "偏移："
+      ],
+      [
+        "Random offset",
+        "隨機偏移"
+      ],
+      [
+        "Min:",
+        "最小值："
+      ],
+      [
+        "Max:",
+        "最大值："
+      ],
+      [
+        "Counter Clockwise",
+        "逆時針"
+      ],
+      [
+        "Reset rotate from item",
+        "重設物件旋轉"
+      ],
+      [
+        "Copies enabled",
+        "啟用複製"
+      ],
+      [
+        "Preview",
+        "預覽"
+      ]
+    ]
+  },
+  {
+    "original": "duplicator.jsx",
+    "localized": "01-03 批次複製物件.jsx",
+    "changes": [
+      [
+        "Copies:",
+        "複本數："
+      ],
+      [
+        "Gutter X:",
+        "X 間距："
+      ],
+      [
+        "Gutter Y:",
+        "Y 間距："
+      ],
+      [
+        "Apply for each elements",
+        "套用至各物件"
+      ],
+      [
+        "Ghost copies (skip steps)",
+        "略過中間複本"
+      ]
+    ]
+  },
+  {
+    "original": "fillinger.jsx",
+    "localized": "01-04 區域填充排列.jsx",
+    "changes": [
+      [
+        "Items size in % of total size",
+        "物件佔總尺寸百分比"
+      ],
+      [
+        "Max:",
+        "最大值："
+      ],
+      [
+        "Min:",
+        "最小值："
+      ],
+      [
+        "Min distance",
+        "最小距離"
+      ],
+      [
+        "Resize value",
+        "縮放數值"
+      ],
+      [
+        "Rotate items:",
+        "旋轉物件："
+      ],
+      [
+        "Random",
+        "隨機"
+      ],
+      [
+        "By value",
+        "依數值"
+      ],
+      [
+        "The item to fill is:",
+        "填充目標："
+      ],
+      [
+        "On top",
+        "最上方"
+      ],
+      [
+        "Below",
+        "下方"
+      ],
+      [
+        "As in [Layers]",
+        "依圖層順序"
+      ],
+      [
+        "Group all items after executing",
+        "執行後群組所有物件"
+      ],
+      [
+        "Random items (if items in the group)",
+        "隨機選用群組物件"
+      ],
+      [
+        "Remove the item to fill after executing",
+        "執行後移除填充目標"
+      ]
+    ]
+  },
+  {
+    "original": "griddder.jsx",
+    "localized": "01-05 網格排列.jsx",
+    "changes": [
+      [
+        "Columns",
+        "欄數"
+      ],
+      [
+        "Gutter Cols:",
+        "欄間距："
+      ],
+      [
+        "Rows:",
+        "列數："
+      ],
+      [
+        "Gutter Rows:",
+        "列間距："
+      ],
+      [
+        "Align:",
+        "對齊："
+      ],
+      [
+        "Bounds:",
+        "邊界："
+      ],
+      [
+        "Group:",
+        "群組："
+      ],
+      [
+        "Crop marks enabled",
+        "啟用裁切標記"
+      ],
+      [
+        "Use transform effect?",
+        "使用變形效果？"
+      ],
+      [
+        "Size:",
+        "尺寸："
+      ],
+      [
+        "Weight:",
+        "粗細："
+      ],
+      [
+        "Offset:",
+        "偏移："
+      ],
+      [
+        "Position:",
+        "位置："
+      ]
+    ]
+  },
+  {
+    "original": "harmonizer.jsx",
+    "localized": "01-06 多物件整齊排列.jsx",
+    "changes": [
+      [
+        "Harmonizer setting",
+        "排列設定"
+      ],
+      [
+        "Columns:",
+        "欄數："
+      ],
+      [
+        "Gutter X:",
+        "X 間距："
+      ],
+      [
+        "Gutter Y:",
+        "Y 間距："
+      ],
+      [
+        "Group",
+        "群組"
+      ],
+      [
+        "Random order",
+        "隨機順序"
+      ],
+      [
+        "Sort items by:",
+        "排序依據："
+      ],
+      [
+        "Reverse order",
+        "反向順序"
+      ],
+      [
+        "Preview",
+        "預覽"
+      ]
+    ]
+  },
+  {
+    "original": "setMaker.jsx",
+    "localized": "01-07 物件分組與套版.jsx",
+    "changes": [
+      [
+        "Columns:",
+        "欄數："
+      ],
+      [
+        "Rows:",
+        "列數："
+      ],
+      [
+        "Set the size of elements",
+        "設定物件尺寸"
+      ],
+      [
+        "Items size:",
+        "物件尺寸："
+      ],
+      [
+        "Gutter Cols:",
+        "欄間距："
+      ],
+      [
+        "Gutter Rows:",
+        "列間距："
+      ],
+      [
+        "Group",
+        "群組"
+      ],
+      [
+        "Random order",
+        "隨機順序"
+      ],
+      [
+        "Sort by Y",
+        "依 Y 排序"
+      ],
+      [
+        "Reverse order",
+        "反向順序"
+      ],
+      [
+        "Group sets each separately",
+        "各組分別群組"
+      ],
+      [
+        "Create artboards per set",
+        "各組建立工作區域"
+      ],
+      [
+        "Artboards setting",
+        "工作區域設定"
+      ],
+      [
+        "Auto size (by set size)",
+        "依組合自動調整尺寸"
+      ],
+      [
+        "W:",
+        "寬："
+      ],
+      [
+        "H:",
+        "高："
+      ],
+      [
+        "Bleed Top:",
+        "上出血："
+      ],
+      [
+        "Bleed Right:",
+        "右出血："
+      ],
+      [
+        "Bleed Bottom:",
+        "下出血："
+      ],
+      [
+        "Bleed Left:",
+        "左出血："
+      ],
+      [
+        "Set name on artboard",
+        "設定工作區域名稱"
+      ],
+      [
+        "Prefix:",
+        "前綴："
+      ],
+      [
+        "Suffix:",
+        "後綴："
+      ],
+      [
+        "File types (separator - comma \",\"):",
+        "檔案類型（以逗號分隔）："
+      ],
+      [
+        "Preview",
+        "預覽"
+      ]
+    ]
+  },
+  {
+    "original": "artboardItemsMoveToNewLayer.jsx",
+    "localized": "02-01 工作區域物件移至新圖層.jsx",
+    "changes": [
+      [
+        "Artboards:",
+        "工作區域："
+      ],
+      [
+        "All",
+        "全部"
+      ],
+      [
+        "Custom",
+        "自訂"
+      ],
+      [
+        "Clear empty layers & sub layers",
+        "清除空白圖層及子圖層"
+      ],
+      [
+        "Layer name from the artboard name",
+        "依工作區域名稱命名圖層"
+      ]
+    ]
+  },
+  {
+    "original": "artboardsResizeWithObjects.jsx",
+    "localized": "02-02 工作區域與物件同步縮放.jsx",
+    "changes": [
+      [
+        "Resize artboard:",
+        "調整工作區域尺寸："
+      ],
+      [
+        "New scale factor",
+        "新縮放比例"
+      ],
+      [
+        "New artboard width",
+        "新工作區域寬度"
+      ],
+      [
+        "New artboard height",
+        "新工作區域高度"
+      ],
+      [
+        "Only active artboard",
+        "僅作用中工作區域"
+      ],
+      [
+        "All artboards",
+        "所有工作區域"
+      ],
+      [
+        "Custom artboards",
+        "自訂工作區域"
+      ],
+      [
+        "Include hidden & locked items",
+        "包含隱藏與鎖定物件"
+      ]
+    ]
+  },
+  {
+    "original": "artboardsRotateWithObjects.jsx",
+    "localized": "02-03 工作區域與物件同步旋轉.jsx",
+    "changes": [
+      [
+        "What to rotate?",
+        "旋轉目標？"
+      ],
+      [
+        "Active Artboard #",
+        "作用中工作區域 #"
+      ],
+      [
+        "All ",
+        "全部"
+      ],
+      [
+        "Rotation angle:",
+        "旋轉角度："
+      ],
+      [
+        "90 CW",
+        "順時針 90 度"
+      ],
+      [
+        "90 CCW",
+        "逆時針 90 度"
+      ]
+    ]
+  },
+  {
+    "original": "createArtboardsFromTheSelection.jsx",
+    "localized": "02-04 依選取物件建立工作區域.jsx",
+    "changes": [
+      [
+        "Selection bounds:",
+        "選取範圍邊界："
+      ],
+      [
+        "Each in the selection",
+        "選取的各物件"
+      ],
+      [
+        "Only selection bounds",
+        "僅選取範圍邊界"
+      ],
+      [
+        "Set name from element",
+        "以物件命名"
+      ],
+      [
+        "Bleed Top:",
+        "上出血："
+      ],
+      [
+        "Bleed Right:",
+        "右出血："
+      ],
+      [
+        "Bleed Bottom:",
+        "下出血："
+      ],
+      [
+        "Bleed Left:",
+        "左出血："
+      ],
+      [
+        "Item bounds:",
+        "物件邊界："
+      ],
+      [
+        "Vsiible",
+        "可見邊界"
+      ],
+      [
+        "Geometric",
+        "幾何邊界"
+      ]
+    ]
+  },
+  {
+    "original": "createRectangleOnArtboard.jsx",
+    "localized": "02-05 建立工作區域矩形.jsx",
+    "changes": [
+      [
+        "Artboards:",
+        "工作區域："
+      ],
+      [
+        "All",
+        "全部"
+      ],
+      [
+        "Custom",
+        "自訂"
+      ]
+    ]
+  },
+  {
+    "original": "cropulka.jsx",
+    "localized": "02-06 裁切工作區域外物件.jsx",
+    "changes": [
+      [
+        "Artboards",
+        "工作區域"
+      ],
+      [
+        "Active",
+        "作用中"
+      ],
+      [
+        "All",
+        "全部"
+      ],
+      [
+        "Custom",
+        "自訂"
+      ],
+      [
+        "Items: Raster, Placed, Mesh",
+        "物件：點陣、置入、網格"
+      ],
+      [
+        "Enabled crop items",
+        "啟用物件裁切"
+      ],
+      [
+        "Crop",
+        "裁切"
+      ],
+      [
+        "Clipping mask",
+        "剪裁遮色片"
+      ],
+      [
+        "Include hidden & locked items",
+        "包含隱藏與鎖定物件"
+      ],
+      [
+        "Crop only the selection",
+        "僅裁切選取物件"
+      ]
+    ]
+  },
+  {
+    "original": "clippBottom.jsx",
+    "localized": "03-01 底層剪裁遮色片.jsx",
+    "changes": []
+  },
+  {
+    "original": "compoundFix.jsx",
+    "localized": "03-02 修復複合路徑.jsx",
+    "changes": [
+      [
+        "Selection",
+        "選取範圍"
+      ],
+      [
+        "All Compounds",
+        "所有複合路徑"
+      ]
+    ]
+  },
+  {
+    "original": "minusOffset.jsx",
+    "localized": "03-03 路徑內縮偏移.jsx",
+    "changes": [
+      [
+        "Offset:",
+        "偏移："
+      ],
+      [
+        "Joins:",
+        "轉角接合："
+      ],
+      [
+        "Miter limit:",
+        "斜接限制："
+      ],
+      [
+        "Each in the group",
+        "群組內各物件"
+      ],
+      [
+        "Group nesting:",
+        "群組巢狀層級："
+      ]
+    ]
+  },
+  {
+    "original": "niceSlice.jsx",
+    "localized": "03-04 物件切片.jsx",
+    "changes": [
+      [
+        "Fragments:",
+        "碎片："
+      ],
+      [
+        "Rotate:",
+        "旋轉："
+      ],
+      [
+        "Offset X:",
+        "X 偏移："
+      ],
+      [
+        "Offset Y:",
+        "Y 偏移："
+      ],
+      [
+        "Gutter:",
+        "間距："
+      ],
+      [
+        "Container:",
+        "容器："
+      ],
+      [
+        "Preview",
+        "預覽"
+      ]
+    ]
+  },
+  {
+    "original": "puzzleClipper.jsx",
+    "localized": "03-05 拼圖剪裁工具.jsx",
+    "changes": []
+  },
+  {
+    "original": "replaceItems.jsx",
+    "localized": "03-06 批次替換物件.jsx",
+    "changes": [
+      [
+        "What to replace?",
+        "取代目標？"
+      ],
+      [
+        "Object in buffer",
+        "剪貼簿物件"
+      ],
+      [
+        "Top object",
+        "最上方物件"
+      ],
+      [
+        "All in group (successively)",
+        "群組全部（依序）"
+      ],
+      [
+        "All in group (random)",
+        "群組全部（隨機）"
+      ],
+      [
+        "Replace items in a group?",
+        "取代群組內物件？"
+      ],
+      [
+        "Fit to element size",
+        "符合物件尺寸"
+      ],
+      [
+        "Copy Width & Height",
+        "複製寬度與高度"
+      ],
+      [
+        "Save original element",
+        "保留原始物件"
+      ],
+      [
+        "Copy colors from element",
+        "複製物件色彩"
+      ],
+      [
+        "Random element rotation",
+        "隨機旋轉物件"
+      ],
+      [
+        "Align symbols by\\nregistration point",
+        "依註冊點對齊符號"
+      ]
+    ]
+  },
+  {
+    "original": "round_any_corner.jsx",
+    "localized": "03-07 任意角點圓角.jsx",
+    "changes": [
+      [
+        "Preview",
+        "預覽"
+      ]
+    ]
+  },
+  {
+    "original": "bigBang.jsx",
+    "localized": "04-01 爆炸效果工具.jsx",
+    "changes": [
+      [
+        "Offset",
+        "偏移"
+      ],
+      [
+        "Key object",
+        "關鍵物件"
+      ],
+      [
+        "Delta:",
+        "差值："
+      ],
+      [
+        "Preview",
+        "預覽"
+      ]
+    ]
+  },
+  {
+    "original": "calendarikko.jsx",
+    "localized": "04-02 自動建立月曆.jsx",
+    "changes": [
+      [
+        "Start Year",
+        "起始年"
+      ],
+      [
+        "Start Month",
+        "起始月"
+      ],
+      [
+        "End Year",
+        "結束年"
+      ],
+      [
+        "End Month",
+        "結束月"
+      ],
+      [
+        "Language:",
+        "語言："
+      ],
+      [
+        "Template:",
+        "範本："
+      ],
+      [
+        "Days week:",
+        "星期："
+      ],
+      [
+        "Weekends:",
+        "週末："
+      ],
+      [
+        "Standart:",
+        "標準："
+      ],
+      [
+        "Frame size:",
+        "框架尺寸："
+      ],
+      [
+        "Width (px, mm)",
+        "寬度 (px, mm)"
+      ],
+      [
+        "Gutter X (px, mm)",
+        "X 間距 (px, mm)"
+      ],
+      [
+        "Height (px, mm)",
+        "高度 (px, mm)"
+      ],
+      [
+        "Gutter Y (px, mm)",
+        "Y 間距 (px, mm)"
+      ],
+      [
+        "Create threaded text for frames?",
+        "建立串接文字框？"
+      ],
+      [
+        "Calendar name:",
+        "月曆名稱："
+      ],
+      [
+        "Days week position:",
+        "星期位置："
+      ],
+      [
+        "Week num position:",
+        "週次位置："
+      ],
+      [
+        "Days week",
+        "星期"
+      ],
+      [
+        "Week numbers",
+        "週次"
+      ],
+      [
+        "Month name",
+        "月份名稱"
+      ],
+      [
+        "Year in month",
+        "月份顯示年份"
+      ],
+      [
+        "Month number in month name",
+        "月份名稱顯示數字"
+      ],
+      [
+        "Enable days of other months",
+        "顯示其他月份日期"
+      ],
+      [
+        "Shapes for frames:",
+        "框架形狀："
+      ],
+      [
+        "Select shape:",
+        "選擇形狀："
+      ],
+      [
+        "Create styles or replace existing?",
+        "建立或取代樣式？"
+      ],
+      [
+        "Holidays - [day].[month]:",
+        "假日 - [日].[月]："
+      ],
+      [
+        "Compact mode:",
+        "精簡模式："
+      ],
+      [
+        "Select calendar:",
+        "選擇月曆："
+      ],
+      [
+        "Symbols",
+        "符號"
+      ],
+      [
+        "Symbol size - fill to frame",
+        "符號尺寸填滿框架"
+      ]
+    ]
+  },
+  {
+    "original": "long_shadow.jsx",
+    "localized": "04-03 長陰影效果.jsx",
+    "changes": [
+      [
+        "Angle:",
+        "角度："
+      ],
+      [
+        "Size:",
+        "尺寸："
+      ],
+      [
+        "Preview",
+        "預覽"
+      ]
+    ]
+  },
+  {
+    "original": "random-dash.jsx",
+    "localized": "04-04 隨機虛線效果.jsx",
+    "changes": [
+      [
+        "Dash:",
+        "虛線："
+      ],
+      [
+        "Min",
+        "最小值"
+      ],
+      [
+        "Max",
+        "最大值"
+      ],
+      [
+        "Gap:",
+        "間隔："
+      ],
+      [
+        "Min",
+        "最小值"
+      ],
+      [
+        "Max",
+        "最大值"
+      ],
+      [
+        "Stroke:",
+        "筆畫："
+      ],
+      [
+        "Min",
+        "最小值"
+      ],
+      [
+        "Max",
+        "最大值"
+      ]
+    ]
+  },
+  {
+    "original": "randomus.jsx",
+    "localized": "04-05 物件隨機變化.jsx",
+    "changes": [
+      [
+        "Fill or Stroke color:",
+        "填色或筆畫色彩："
+      ],
+      [
+        "For all items",
+        "套用至所有物件"
+      ],
+      [
+        "Fill or Stroke swatches:",
+        "填色或筆畫色票："
+      ],
+      [
+        "For all items",
+        "套用至所有物件"
+      ],
+      [
+        "Scale:",
+        "縮放："
+      ],
+      [
+        "Rotate:",
+        "旋轉："
+      ],
+      [
+        "Each items",
+        "各個物件"
+      ],
+      [
+        "Use original",
+        "使用原始物件"
+      ],
+      [
+        "Each items",
+        "各個物件"
+      ],
+      [
+        "Use original",
+        "使用原始物件"
+      ],
+      [
+        "Opacity:",
+        "不透明度："
+      ],
+      [
+        "Position:",
+        "位置："
+      ],
+      [
+        "Each items",
+        "各個物件"
+      ],
+      [
+        "Use original",
+        "使用原始物件"
+      ],
+      [
+        "Each items",
+        "各個物件"
+      ],
+      [
+        "Use original",
+        "使用原始物件"
+      ]
+    ]
+  },
+  {
+    "original": "rich_glitch.jsx",
+    "localized": "04-06 故障藝術效果.jsx",
+    "changes": [
+      [
+        "Fragments:",
+        "碎片："
+      ],
+      [
+        "Offset X:",
+        "X 偏移："
+      ],
+      [
+        "Offset Y:",
+        "Y 偏移："
+      ],
+      [
+        "Levels:",
+        "層級："
+      ],
+      [
+        "Direction:",
+        "方向："
+      ],
+      [
+        "Preview",
+        "預覽"
+      ]
+    ]
+  },
+  {
+    "original": "batchTextEdit.jsx",
+    "localized": "05-01 批次編輯文字.jsx",
+    "changes": [
+      [
+        "Sort by [Layers] tree\\ninstead of visual order",
+        "依圖層樹排序\\n而非視覺順序"
+      ],
+      [
+        "Reverse display order",
+        "反轉顯示順序"
+      ]
+    ]
+  },
+  {
+    "original": "forceCloseOtherDocuments.jsx",
+    "localized": "05-02 關閉其他文件.jsx",
+    "changes": [
+      [
+        "Exclude documents:",
+        "排除文件："
+      ],
+      [
+        "Only read",
+        "唯讀"
+      ]
+    ]
+  },
+  {
+    "original": "inlineSVGToAI.jsx",
+    "localized": "05-03 SVG程式碼匯入.jsx",
+    "changes": [
+      [
+        "Please paste your svg code:",
+        "請貼上 SVG 程式碼："
+      ],
+      [
+        "Insert through \"Open\" (without crash AI)",
+        "透過開啟方式插入"
+      ]
+    ]
+  },
+  {
+    "original": "optimizero.jsx",
+    "localized": "05-04 文件最佳化清理.jsx",
+    "changes": [
+      [
+        "Remove Hidden items",
+        "移除隱藏物件"
+      ],
+      [
+        "Remove Ghost items",
+        "移除空殼物件"
+      ],
+      [
+        "Fix Compound Path Items",
+        "修復複合路徑物件"
+      ],
+      [
+        "Remove empty layers",
+        "移除空白圖層"
+      ],
+      [
+        "Embed rester items",
+        "嵌入點陣物件"
+      ],
+      [
+        "Symbols break link",
+        "解除符號連結"
+      ],
+      [
+        "Expand items (styles)",
+        "展開物件（樣式）"
+      ]
+    ]
+  },
+  {
+    "original": "smallWorker.jsx",
+    "localized": "05-05 多功能輔助工具.jsx",
+    "changes": []
+  },
+  {
+    "original": "transferSwatches.jsx",
+    "localized": "05-06 跨文件色票轉移.jsx",
+    "changes": [
+      [
+        "Please select a document!",
+        "請選取文件！"
+      ],
+      [
+        "Replace the same by name",
+        "依名稱取代同名物件"
+      ]
+    ]
+  }
+]

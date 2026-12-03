@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const code=fs.readFileSync(path.join(__dirname,'../extension/jsx/host.jsx'),'utf8');
+let called=0,missing=false,fail=false;const app={userInteractionLevel:7};
+const ctx={app,File:p=>({exists:!missing,path:p}),$:{evalFile:f=>{called++;app.userInteractionLevel=0;if(fail)throw new Error('mock');}}};
+vm.createContext(ctx);vm.runInContext(code,ctx);const run=ctx.LadyginTWPanel.run;
+assert.strictEqual(run(0,'C:/Test'),'OK');assert.strictEqual(app.userInteractionLevel,7);
+assert.ok(run(-1,'C:/Test').startsWith('錯誤'));assert.strictEqual(called,1);
+missing=true;assert.ok(run(1,'C:/Test').startsWith('錯誤'));missing=false;fail=true;
+assert.ok(run(2,'C:/Test').startsWith('錯誤'));assert.strictEqual(app.userInteractionLevel,7);
+console.log('PASS host mock: dispatch, invalid index, missing script, exception, interaction restore');

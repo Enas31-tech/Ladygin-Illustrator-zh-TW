@@ -3,7 +3,7 @@
   var paths = { 'taiwan-pay-bot': 'assets/qr/taiwan-pay-bot.png', 'taiwan-pay-post': 'assets/qr/taiwan-pay-post.png', 'jkopay': 'assets/qr/jkopay.png' };
   var root = document.getElementById('methods'), overall = document.getElementById('overall'), active = 0;
   function element(tag, cls, value) { var e = document.createElement(tag); if (cls) e.className = cls; if (value) e.textContent = value; return e; }
-  function summary() { overall.textContent = active ? '可使用 ' + active + ' 種支持方式；付款前請核對收款人。' : '收款方式準備中，工具仍可免費使用。'; }
+  function summary() { overall.textContent = active ? '可使用 ' + active + ' 種臺灣支持方式；付款前請核對收款人。' : '臺灣收款方式準備中，工具仍可免費使用。'; }
   var methods = window.SUPPORT_CONFIG && window.SUPPORT_CONFIG.methods;
   if (!Array.isArray(methods)) { root.appendChild(element('p', '', '收款設定未載入，請勿轉帳。')); return; }
   var used = Object.create(null);

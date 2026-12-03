@@ -1,22 +1,37 @@
 <div align="center">
 
+<img src="assets/readme/banner.svg" alt="Illustrator Toolbox 獨立品牌橫幅" width="960">
+
 # Illustrator 中文工具箱
 
-### 讓設計更專注，讓操作更簡單。
+**讓設計更專注，讓操作更簡單。**
 
-**32 個工具 · 5 大分類 · 免費開源 · 繁體中文**
+`v3.0.0-beta.1` · `MIT` · `32 個工具` · `繁體中文`
 
-Windows 11 / Illustrator 2026 / CEP 12 · v3.0.0-beta.1 公開測試版
+<a href="https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip"><img src="assets/readme/download.svg" alt="立即下載 Windows 安裝包" width="240"></a>
+<a href="https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/"><img src="assets/readme/coffee.svg" alt="請我喝咖啡" width="240"></a>
 
-[**↓ 下載 Windows 安裝包**](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip)　｜　[**專案網站**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/)　｜　[**♡ 打賞支持**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/)
+[**下載 Windows 安裝包**](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip)　·　[**☕ 請我喝咖啡**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/)
 
-[所有發布版本](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases) · [SHA256 校驗檔](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/SHA256SUMS.txt) · [中文操作手冊](TOOL-GUIDE.md)
+[專案網站](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/) · [所有版本](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases) · [中文操作手冊](TOOL-GUIDE.md) · [SHA256 校驗檔](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/SHA256SUMS.txt)
+
+Windows 11 / Illustrator 2026 / CEP 12 · 公開測試版
 
 </div>
 
 ---
 
 以 Alexander Ladygin 的 [Illustrator Scripts](https://github.com/alexander-ladygin/illustrator-scripts) 為基礎的非官方繁體中文工具集。32 個實用工具、可停駐面板、五大分類、中英文搜尋、收藏、最近使用與雙擊執行。免費開源；原始授權及第三方聲明見下方。
+
+## 核心特色
+
+| 功能 | 說明 |
+|:--|:--|
+| 可停駐式面板 | 浮動或整合至 Illustrator 工作區 |
+| 繁體中文介面 | 降低英文腳本使用門檻 |
+| 搜尋與收藏 | 快速找到常用工具，保留最近使用紀錄 |
+| 雙擊執行 | 減少重複開啟工具的步驟 |
+| 安裝管理 | 支援雙擊安裝、備份、解除安裝及還原 |
 
 ## 下載與安裝
 
@@ -29,7 +44,7 @@ Windows 11 / Illustrator 2026 / CEP 12 · v3.0.0-beta.1 公開測試版
 
 `Verify.cmd`：核對安裝檔案；`Uninstall.cmd`：移除面板並備份；`Restore.cmd`：選擇文件資料夾中 `Ladygin_Backup_*` 的 state.json 還原。日誌在 `%LOCALAPPDATA%/LadyginToolbox/Logs/`。勿以其他帳號提升權限。PowerShell Bypass 僅作用於該次程序。
 
-## 功能分類
+## 32 個工具｜五大功能分類
 
 | 分類 | 工具數 |
 |---|---:|
@@ -47,9 +62,9 @@ Windows 11 / Illustrator 2026 / CEP 12 · v3.0.0-beta.1 公開測試版
 
 2026-12-02 使用者回報 Beta.1 實機測試 OK；未提供逐工具、解除安裝、還原及失敗回滾的詳細測試紀錄。此次首次發布文件補強未修改原已測試的執行程式。其他 Illustrator 版本、macOS、正式簽章及所有動態字串仍未驗證。詳細見 [驗收清單](RC-CHECKLIST.md) 與驗證紀錄。
 
-## 支持持續維護
+## ☕ 請我喝咖啡
 
-[**♡ 前往打賞支持頁**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/) · [打賞頁設定說明](support/README.md) · 打賞完全自願，不影響免費使用。本次保留臺灣 Pay（臺灣銀行／中華郵政）、街口支付的配置位置，尚未提供實際收款 QR，所有方式均停用。專案網站及打賞頁已部署至 GitHub Pages。
+[**☕ 請我喝咖啡**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/) · [打賞頁設定說明](support/README.md) · 打賞完全自願，不影響免費使用。本次保留臺灣 Pay（臺灣銀行／中華郵政）、街口支付的配置位置，尚未提供實際收款 QR，所有方式均停用。專案網站及打賞頁已部署至 GitHub Pages。
 
 ## 問題回報、授權及致謝
 

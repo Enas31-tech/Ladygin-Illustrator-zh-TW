@@ -56,15 +56,9 @@ Windows 11 / Illustrator 2026 / CEP 12 · 公開測試版
 
 [完整中文操作手冊](TOOL-GUIDE.md) · [常見問題](FAQ.md) · [更新紀錄](CHANGELOG.md) · [後續規劃](ROADMAP.md)
 
-## 安全、測試與限制
+## ☕ 自願支持
 
-本版 CEP 未簽章，安裝會啟用目前帳號的全域 CSXS.12 PlayerDebugMode，可能允許其他未簽章 CEP 外掛載入。解除安裝不會自動關閉，以免影響其他擴充功能。請閱讀 [安全政策](SECURITY.md)、[使用與免責聲明](DISCLAIMER.md)、[隱私權說明](PRIVACY.md)，並先備份設計文件。個別腳本仍有模態視窗及英文介面。
-
-2026-12-02 使用者回報 Beta.1 實機測試 OK；未提供逐工具、解除安裝、還原及失敗回滾的詳細測試紀錄。此次首次發布文件補強未修改原已測試的執行程式。其他 Illustrator 版本、macOS、正式簽章及所有動態字串仍未驗證。詳細見 [驗收清單](RC-CHECKLIST.md) 與驗證紀錄。
-
-## ☕ 請我喝咖啡
-
-[**☕ 請我喝咖啡**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/) · [打賞頁設定說明](support/README.md) · 打賞完全自願，不影響免費使用。本次保留臺灣 Pay（臺灣銀行／中華郵政）、街口支付的配置位置，尚未提供實際收款 QR，所有方式均停用。專案網站及打賞頁已部署至 GitHub Pages。
+[**☕ 前往自願支持頁**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/) · 支持完全自願，不影響免費使用。付款方式與 QR Code 以支持頁目前設定為準。
 
 ## 問題回報、授權及致謝
 

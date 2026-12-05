@@ -2,6 +2,6 @@
 window.SUPPORT_CONFIG = {
   projectName: "Ladygin Illustrator",
   homeUrl: "../",
-  intro: "目前尚未開放收款。Ladygin Illustrator 的所有功能仍可免費使用，無須付款。",
-  footerText: "感謝你使用 Ladygin Illustrator。"
+  intro: "如果 Ladygin Illustrator 對你有幫助，歡迎自由支持後續開發與維護。支持完全自願，不影響任何免費功能。",
+  footerText: "感謝你支持 Ladygin Illustrator。"
 };

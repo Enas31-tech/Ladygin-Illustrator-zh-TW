@@ -1,15 +1,27 @@
-# 打賞頁｜自願支持
+# Ladygin Illustrator｜自願支持頁
 
-此為獨立靜態頁，與 Illustrator 面板及安裝流程分離，打賞不影響免費功能。GitHub Pages 啟用後，網址格式為 `https://<GitHub帳號>.github.io/Ladygin-Illustrator-zh-TW/support/`（依實際 Repository 名稱）。發布工具亦會輸出實際網址；可將該網址放到 Repository 的 Website 欄位。未啟用 Pages 前可本機開啟 index.html 預覽；若瀏覽器限制本機 file:// 資源載入，請透過 GitHub Pages 或本機 HTTP 靜態伺服器開啟。
+本頁與 Illustrator CEP 面板、安裝程式及發行套件分離。支持完全自願，不影響任何免費功能。
 
 ## 目前狀態
-臺灣 Pay（臺灣銀行）、臺灣 Pay（中華郵政）、街口支付三項均停用。沒有真實收款 QR，因此不附任何可掃描的假碼或圖檔。`config.js` 已預留指定路徑。無第三方追蹤、付款 API、外部字型與標誌素材。
 
-## 後續開放收款
-1. 確認支付帳號與服務條款允許公開收款、所需的稅務／收款義務，從官方 App 匯出真正的 QR。
-2. 依 `assets/qr/README.md` 的三個固定 PNG 名稱存放；不要公開交易紀錄、完整私人帳號或其他不必要的資訊。`assets/logos/` 只預留，不附未授權標誌。
-3. 在 `config.js` 對應項目填入可公開且經核對的 `recipient`，將 `enabled` 改為 `true`。未填收款人、路徑不符、檔案無法載入時不顯示 QR。
-4. 用不同裝置及對應支付 App 實際核對收款人、掃描結果、金額設定及付款方式；先以本機預覽、再發布到 GitHub。
-5. 只提交這次確認可公開的支援頁資產，勿覆寫已發布的 Beta.1 安裝檔、tag 或 SHA256。若更換收款人，更新說明並再次驗證。
+- 模板版本：1.0.9（依共用 Support Page Template 專案）
+- 付款狀態：全部停用，尚未開放收款。
+- 付款方式：support/payments.js 為空陣列，沒有任何可顯示的付款方式。
+- 付款素材：本頁不包含 QR 圖片、收款連結或付款帳號。
+- 功能使用：Ladygin Illustrator 所有功能仍可免費使用，無須付款。
 
-首次發布包包含預留頁，不會自動啟用真實支付。此頁不提供收據、交易確認或付款後功能解鎖；打賞並非公益募款，不承諾特定服務、功能或維護期限。
+## 檔案結構
+
+- index.html：支持頁結構。
+- config.js：本專案頁面文案及返回首頁設定。
+- payments.js：付款方式設定，目前為空陣列。
+- assets/support.css、assets/support.js：共用模板 1.0.9 的樣式與互動程式（已移除 PayPal 固定收款連結）。
+- TEMPLATE-VERSION：記錄採用的共用模板版本。
+
+## 未來如需開放收款
+
+必須先取得本專案所有者核准，並由收款人本人提供及核實本專案專屬的官方收款資訊與 QR 素材。不可挪用其他專案素材、建立假 QR 或推測收款對象。確認前，payments.js 維持空陣列，且不提交付款素材。
+
+## 範圍與安全
+
+此頁不使用付款 API、後端、分析追蹤、外部字型或第三方執行期依賴。此整合不修改 CEP 面板、安裝程式、Beta.1 套件、Release、Tag 或 SHA256。

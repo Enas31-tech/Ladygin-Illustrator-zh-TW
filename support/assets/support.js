@@ -104,7 +104,7 @@
   }
 
   document.title = text(config.projectName, "本專案") + "｜自願支持";
-  document.getElementById("page-title").textContent = "自願支持 " + text(config.projectName, "本專案");
+  document.getElementById("page-title").textContent = text(config.supportTitle, "請作者喝杯咖啡 ☕");
   document.getElementById("intro").textContent =
     text(config.intro, "如果這個專案對你有幫助，歡迎自由支持後續開發與維護。");
   document.getElementById("footer-project").textContent =

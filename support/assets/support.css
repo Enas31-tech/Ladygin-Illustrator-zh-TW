@@ -73,3 +73,5 @@ button { font: inherit; }
 }
 @media (max-width: 360px) { .method-options { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+
+.method-options[hidden] { display: none; }

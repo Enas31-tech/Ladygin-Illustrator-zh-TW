@@ -7,12 +7,19 @@
   const panel = document.getElementById("payment-panel");
   const text = (value, fallback = "") =>
     typeof value === "string" ? value.trim() : fallback;
+  const approvedImagePrefix =
+    "https://raw.githubusercontent.com/Enas31-tech/Chrome-Bookmark-Workspace/main/support/assets/";
 
-  function safeLocalImagePath(value) {
+  function safeImageUrl(value) {
     const path = text(value);
-    if (!path || path.startsWith("/") || path.startsWith("//") ||
-        /^[a-z][a-z0-9+.-]*:/i.test(path) || path.includes("..")) return "";
-    return path;
+    if (!path || !path.startsWith(approvedImagePrefix)) return "";
+    const filename = path.slice(approvedImagePrefix.length);
+    return ["paypal.png", "ctbc.png", "bot.png", "post.png"].includes(filename) ? path : "";
+  }
+
+  function safePaymentUrl(value) {
+    const url = text(value);
+    return url.startsWith("https://www.paypal.com/ncp/payment/") ? url : "";
   }
 
   function safeHomeUrl(value) {
@@ -32,8 +39,8 @@
 
   function createPayment(method, index) {
     const name = text(method.name);
-    const imagePath = safeLocalImagePath(method.image);
-    if (!name || !imagePath) return null;
+    const imageUrl = safeImageUrl(method.image);
+    if (!name || !imageUrl) return null;
 
     const button = document.createElement("button");
     button.type = "button";
@@ -45,46 +52,52 @@
     button.tabIndex = -1;
     addText(button, "strong", "method-name", name);
     addText(button, "span", "method-kind", method.type === "online" ? "線上付款" : "銀行／郵局轉帳");
-
     button.addEventListener("click", () => selectPayment(index));
     optionsRoot.appendChild(button);
-    return { method, name, imagePath, button };
+    return { method, name, imageUrl, button };
   }
 
   function renderPanel(item) {
     panel.replaceChildren();
     panel.setAttribute("aria-labelledby", item.button.id);
-
     const content = document.createElement("div");
     content.className = "payment-content";
     const copy = document.createElement("div");
     copy.className = "payment-copy";
     addText(copy, "p", "payment-kicker", "PAYMENT METHOD");
     addText(copy, "h3", "", item.name);
-    addText(copy, "p", "payment-description", "依照頁面提供的付款資訊完成自願支持。");
+    addText(copy, "p", "payment-description", "依照頁面提供的資訊完成自願支持。");
 
+    const paymentUrl = safePaymentUrl(item.method.paymentUrl);
+    if (paymentUrl) {
+      const action = document.createElement("a");
+      action.className = "payment-action";
+      action.href = paymentUrl;
+      action.target = "_blank";
+      action.rel = "noopener noreferrer";
+      action.textContent = "前往 PayPal 付款";
+      copy.appendChild(action);
+    }
     addText(copy, "p", "payment-footnote", "付款前請確認交易資訊及付款對象。");
 
     const stage = document.createElement("div");
     stage.className = "qr-stage";
     const link = document.createElement("a");
     link.className = "qr-link";
-    link.href = item.imagePath;
+    link.href = item.imageUrl;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.setAttribute("aria-label", "開啟 " + item.name + " 的 QR 圖片原檔");
-
     const image = document.createElement("img");
     image.className = "qr-image";
-    image.src = item.imagePath;
-    image.alt = item.name + " 付款圖片";
+    image.src = item.imageUrl;
+    image.alt = item.name + " 付款 QR Code";
     image.addEventListener("error", () => {
       link.remove();
       addText(stage, "p", "qr-error", "QR 圖片目前無法載入，請稍後再試。");
     }, { once: true });
     link.appendChild(image);
     stage.appendChild(link);
-
     content.append(copy, stage);
     panel.appendChild(content);
     panel.setAttribute("aria-busy", "false");
@@ -96,7 +109,6 @@
     text(config.intro, "如果這個專案對你有幫助，歡迎自由支持後續開發與維護。");
   document.getElementById("footer-project").textContent =
     text(config.footerText, "感謝你的支持。");
-
   const homeUrl = safeHomeUrl(config.homeUrl);
   document.getElementById("project-home").href = homeUrl;
   document.getElementById("footer-home").href = homeUrl;

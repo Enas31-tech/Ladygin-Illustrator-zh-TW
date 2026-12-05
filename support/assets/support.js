@@ -41,7 +41,6 @@
     const name = text(method.name);
     const imageUrl = safeImageUrl(method.image);
     if (!name || !imageUrl) return null;
-
     const button = document.createElement("button");
     button.type = "button";
     button.className = "method-option";
@@ -67,7 +66,6 @@
     addText(copy, "p", "payment-kicker", "PAYMENT METHOD");
     addText(copy, "h3", "", item.name);
     addText(copy, "p", "payment-description", "謝謝你的支持！每一份心意，都是讓專案繼續前進的小小動力 ♡");
-
     const paymentUrl = safePaymentUrl(item.method.paymentUrl);
     if (paymentUrl) {
       const action = document.createElement("a");
@@ -79,7 +77,6 @@
       copy.appendChild(action);
     }
     addText(copy, "p", "payment-footnote", "付款前請確認交易資訊及付款對象。");
-
     const stage = document.createElement("div");
     stage.className = "qr-stage";
     const link = document.createElement("a");
@@ -103,12 +100,12 @@
     panel.setAttribute("aria-busy", "false");
   }
 
-  document.title = text(config.projectName, "本專案") + "｜自願支持";
-  document.getElementById("page-title").textContent = text(config.supportTitle, "請作者喝杯咖啡 ☕");
+  document.title = "請作者喝杯咖啡 ☕";
+  document.getElementById("page-title").textContent = "請作者喝杯咖啡 ☕";
   document.getElementById("intro").textContent =
-    text(config.intro, "如果這個專案對你有幫助，歡迎自由支持後續開發與維護。");
+    "如果這個專案幫上了你的忙，你的鼓勵就是持續開發與更新的最大動力♡";
   document.getElementById("footer-project").textContent =
-    text(config.footerText, "感謝你的支持。");
+    "謝謝你的支持！每一份心意，都是讓專案繼續前進的小小動力 ♡";
   const homeUrl = safeHomeUrl(config.homeUrl);
   document.getElementById("project-home").href = homeUrl;
   document.getElementById("footer-home").href = homeUrl;

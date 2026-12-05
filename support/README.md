@@ -2,25 +2,28 @@
 
 本頁與 Illustrator CEP 面板、安裝程式及發行套件分離。支持完全自願，不影響任何免費功能。
 
-## 目前狀態
+## 目前設定
 
-- 模板版本：1.0.9（依共用 Support Page Template 專案）
-- 付款狀態：全部停用，尚未開放收款。
-- 付款方式：support/payments.js 為空陣列，沒有任何可顯示的付款方式。
-- 付款素材：本頁不包含 QR 圖片、收款連結或付款帳號。
-- 功能使用：Ladygin Illustrator 所有功能仍可免費使用，無須付款。
+- 共用模板版本：1.0.9
+- 付款方式：PayPal、中國信託商業銀行、臺灣銀行、中華郵政。
+- QR 圖片：沿用使用者已驗證的公開 Chrome Bookmark Workspace 支持頁素材，直接引用原始公開圖片網址，未重新產生或修改。
+- PayPal 付款連結：沿用來源專案原設定。
+- 支持與功能解鎖無關，Ladygin Illustrator 所有功能仍免費使用。
+
+## 素材來源
+
+- Repository：https://github.com/Enas31-tech/Chrome-Bookmark-Workspace
+- QR 圖片目錄：https://github.com/Enas31-tech/Chrome-Bookmark-Workspace/tree/main/support/assets
+- PayPal 付款頁：https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4
+
+本頁直接引用來源專案的公開 QR 圖片，來源圖片變更或移除時，本頁圖片亦可能無法顯示。付款前請使用者自行在支付 App 中核對收款對象及交易內容。
 
 ## 檔案結構
 
 - index.html：支持頁結構。
 - config.js：本專案頁面文案及返回首頁設定。
-- payments.js：付款方式設定，目前為空陣列。
-- assets/support.css、assets/support.js：共用模板 1.0.9 的樣式與互動程式（已移除 PayPal 固定收款連結）。
-- TEMPLATE-VERSION：記錄採用的共用模板版本。
-
-## 未來如需開放收款
-
-必須先取得本專案所有者核准，並由收款人本人提供及核實本專案專屬的官方收款資訊與 QR 素材。不可挪用其他專案素材、建立假 QR 或推測收款對象。確認前，payments.js 維持空陣列，且不提交付款素材。
+- payments.js：四種付款方式與來源素材 URL。
+- assets/support.css、assets/support.js：共用模板 1.0.9 的樣式與互動程式，並限制圖片來源及 PayPal 付款連結網域。
 
 ## 範圍與安全
 

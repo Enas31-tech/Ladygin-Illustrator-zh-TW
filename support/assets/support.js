@@ -51,7 +51,7 @@
     button.setAttribute("aria-selected", "false");
     button.tabIndex = -1;
     addText(button, "strong", "method-name", name);
-    addText(button, "span", "method-kind", method.type === "online" ? "線上付款" : "銀行／郵局轉帳");
+    addText(button, "span", "method-kind", method.type === "online" ? "線上付款" : "銀行／掃碼轉帳");
     button.addEventListener("click", () => selectPayment(index));
     optionsRoot.appendChild(button);
     return { method, name, imageUrl, button };
@@ -66,7 +66,7 @@
     copy.className = "payment-copy";
     addText(copy, "p", "payment-kicker", "PAYMENT METHOD");
     addText(copy, "h3", "", item.name);
-    addText(copy, "p", "payment-description", "依照頁面提供的資訊完成自願支持。");
+    addText(copy, "p", "payment-description", "謝謝你的支持！每一份心意，都是讓專案繼續前進的小小動力 ♡");
 
     const paymentUrl = safePaymentUrl(item.method.paymentUrl);
     if (paymentUrl) {

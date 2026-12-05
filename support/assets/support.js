@@ -12,14 +12,9 @@
 
   function safeImageUrl(value) {
     const path = text(value);
-    if (!path || path.startsWith("/") || path.startsWith("//") ||
-        /^[a-z][a-z0-9+.-]*:/i.test(path) && !path.startsWith(approvedImagePrefix) ||
-        path.includes("..")) return "";
-    if (path.startsWith(approvedImagePrefix)) {
-      const filename = path.slice(approvedImagePrefix.length);
-      return ["paypal.png", "ctbc.png", "bot.png", "post.png"].includes(filename) ? path : "";
-    }
-    return path;
+    if (!path || !path.startsWith(approvedImagePrefix)) return "";
+    const filename = path.slice(approvedImagePrefix.length);
+    return ["paypal.png", "ctbc.png", "bot.png", "post.png"].includes(filename) ? path : "";
   }
 
   function safePaymentUrl(value) {

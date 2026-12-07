@@ -14,7 +14,7 @@
 
 [專案網站](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/) · [所有版本](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases) · [中文操作手冊](TOOL-GUIDE.md) · [SHA256 校驗檔](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/SHA256SUMS.txt)
 
-<a href="https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/"><img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E4%BD%9C%E8%80%85-%E6%89%93%E8%B3%9E%E6%94%AF%E6%8C%81-f59e0b?style=for-the-badge" alt="支持作者／打賞支持"></a>
+<a href="https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/"><img src="https://img.shields.io/badge/%E8%AB%8B%E4%BD%9C%E8%80%85%E5%96%9D%E5%92%96%E5%95%A1-f59e0b?style=for-the-badge" alt="請作者喝咖啡"></a>
 
 Windows 11 / Illustrator 2026 / CEP 12 · 公開測試版
 

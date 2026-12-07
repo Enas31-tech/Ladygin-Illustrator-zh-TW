@@ -9,9 +9,8 @@
 `v3.0.0-beta.1` · `MIT` · `32 個工具` · `繁體中文`
 
 <a href="https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip"><img src="assets/readme/download.svg" alt="立即下載 Windows 安裝包" width="240"></a>
-<a href="https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/"><img src="assets/readme/coffee.svg" alt="請我喝咖啡" width="240"></a>
 
-[**下載 Windows 安裝包**](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip)　·　[**☕ 請我喝咖啡**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/)
+[**下載 Windows 安裝包**](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip)
 
 [專案網站](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/) · [所有版本](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases) · [中文操作手冊](TOOL-GUIDE.md) · [SHA256 校驗檔](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/SHA256SUMS.txt)
 
@@ -61,10 +60,6 @@ Windows 11 / Illustrator 2026 / CEP 12 · 公開測試版
 本版 CEP 未簽章，安裝會啟用目前帳號的全域 CSXS.12 PlayerDebugMode，可能允許其他未簽章 CEP 外掛載入。解除安裝不會自動關閉，以免影響其他擴充功能。請閱讀 [安全政策](SECURITY.md)、[使用與免責聲明](DISCLAIMER.md)、[隱私權說明](PRIVACY.md)，並先備份設計文件。個別腳本仍有模態視窗及英文介面。
 
 2026-12-02 使用者回報 Beta.1 實機測試 OK；未提供逐工具、解除安裝、還原及失敗回滾的詳細測試紀錄。此次首次發布文件補強未修改原已測試的執行程式。其他 Illustrator 版本、macOS、正式簽章及所有動態字串仍未驗證。詳細見 [驗收清單](RC-CHECKLIST.md) 與驗證紀錄。
-
-## ☕ 自願支持
-
-[**☕ 前往自願支持頁**](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/) · 支持完全自願，不影響免費使用。付款方式與 QR Code 以支持頁目前設定為準。
 
 ## 問題回報、授權及致謝
 

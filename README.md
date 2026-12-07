@@ -12,7 +12,9 @@
 
 [**下載 Windows 安裝包**](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip)
 
-[專案網站](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/) · [所有版本](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases) · [中文操作手冊](TOOL-GUIDE.md) · [SHA256 校驗檔](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/SHA256SUMS.txt) · [支持作者](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/)
+[專案網站](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/) · [所有版本](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases) · [中文操作手冊](TOOL-GUIDE.md) · [SHA256 校驗檔](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/SHA256SUMS.txt)
+
+<a href="https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/"><img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E4%BD%9C%E8%80%85-%E6%89%93%E8%B3%9E%E6%94%AF%E6%8C%81-f59e0b?style=for-the-badge" alt="支持作者／打賞支持"></a>
 
 Windows 11 / Illustrator 2026 / CEP 12 · 公開測試版
 

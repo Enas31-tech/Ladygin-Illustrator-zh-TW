@@ -8,13 +8,12 @@
 
 `v3.0.0-beta.1` · `MIT` · `32 個工具` · `繁體中文`
 
-<a href="https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip"><img src="assets/readme/download.svg" alt="立即下載 Windows 安裝包" width="240"></a>
+<a href="https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip"><img src="assets/readme/download.svg" alt="立即下載 Windows 安裝包" width="280" height="64"></a>
 
-[**下載 Windows 安裝包**](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip)
 
 [專案網站](https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/) · [所有版本](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases) · [中文操作手冊](TOOL-GUIDE.md) · [SHA256 校驗檔](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/SHA256SUMS.txt)
 
-<a href="https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/"><img src="https://img.shields.io/badge/%E8%AB%8B%E4%BD%9C%E8%80%85%E5%96%9D%E5%92%96%E5%95%A1-f59e0b?style=for-the-badge" alt="請作者喝咖啡"></a>
+<a href="https://enas31-tech.github.io/Ladygin-Illustrator-zh-TW/support/"><img src="assets/readme/coffee.svg" alt="請作者喝咖啡" width="280" height="64"></a>
 
 Windows 11 / Illustrator 2026 / CEP 12 · 公開測試版
 
@@ -36,7 +35,7 @@ Windows 11 / Illustrator 2026 / CEP 12 · 公開測試版
 
 ## 下載與安裝
 
-**[直接下載 Windows 安裝包](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/download/v3.0.0-beta.1/Illustrator-Toolbox-zh-TW-v3.0.0-beta.1-Windows.zip)** 或前往 [版本發布頁](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/tag/v3.0.0-beta.1)。原始碼 ZIP 主要供開發與維護。下載後可依 `SHA256SUMS.txt` 核對檔案，雜湊不等於數位簽章。
+請使用上方的下載按鈕，或前往 [版本發布頁](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW/releases/tag/v3.0.0-beta.1)。原始碼 ZIP 主要供開發與維護。下載後可依 `SHA256SUMS.txt` 核對檔案，雜湊不等於數位簽章。
 
 1. 完整解壓 ZIP，儲存文件並關閉 Illustrator。
 2. 雙擊 `Install.cmd`，以目前 Windows 帳號接受 UAC；閱讀未簽章警告後輸入 Y。
